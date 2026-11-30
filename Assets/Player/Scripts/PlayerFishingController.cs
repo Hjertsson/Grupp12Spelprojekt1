@@ -19,8 +19,10 @@ public class PlayerFishingController : MonoBehaviour
     [SerializeField]
     private GameObject PauseMenuObject;
     private bool paused = false;
-
+    
+    //för visuella effekter & scene transitions
     public UnityEvent OnSceneChange;
+    public UnityEvent OnBite;
     public void PauseGame()
     {
         paused = !paused;
@@ -66,6 +68,8 @@ public class PlayerFishingController : MonoBehaviour
         Debug.Log("minigame start");
         minigameTimer = 2;
         minigameActive = true;
+        
+        OnBite.Invoke();
     }
 
     IEnumerator changeScene()
