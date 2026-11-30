@@ -2266,11 +2266,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 434e8b0711dfe3146bd3bd93f436927c, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 271801d09c9ab4f4f90a4503a07bc8ae, type: 3}
+  m_Resource: {fileID: 8300000, guid: 9b2014d5a0bb09f4db35d9ca3870a5fa, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
