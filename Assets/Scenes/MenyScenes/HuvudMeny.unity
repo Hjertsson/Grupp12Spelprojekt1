@@ -2168,7 +2168,7 @@ GameObject:
   - component: {fileID: 1126943956}
   - component: {fileID: 1126943955}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: GameTitle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2213,7 +2213,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Game titel
+  m_text: Game title
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 350051191f5dbdd4ca5c13839bff1c31, type: 2}
   m_sharedMaterial: {fileID: -3667942338065286475, guid: 350051191f5dbdd4ca5c13839bff1c31, type: 2}
@@ -2250,7 +2250,7 @@ MonoBehaviour:
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 0
+  m_characterSpacing: 9
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -3469,7 +3469,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2122466870}
         m_TargetAssemblyTypeName: SceneSwitcher, Assembly-CSharp
-        m_MethodName: SwitchScene
+        m_MethodName: StartSceneDelay
         m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5017,7 +5017,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4734948762644544761, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8094399305995607678, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
       propertyPath: m_Pivot.x
@@ -5312,7 +5312,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2122466870}
         m_TargetAssemblyTypeName: SceneSwitcher, Assembly-CSharp
-        m_MethodName: SwitchScene
+        m_MethodName: StartSceneDelay
         m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
