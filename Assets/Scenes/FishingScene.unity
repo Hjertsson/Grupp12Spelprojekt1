@@ -535,6 +535,21 @@ MonoBehaviour:
   animator: {fileID: 577893734}
   particleSystem: {fileID: 1507828623}
   PauseMenuObject: {fileID: 988678486}
+  OnSceneChange:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 7228540827156212030}
+        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
+        m_MethodName: Play
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: FishingSceneExit
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &1407279649
 Transform:
   m_ObjectHideFlags: 0
@@ -6161,6 +6176,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
+--- !u!95 &7228540827156212030 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 8746134804277071872, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
+  m_PrefabInstance: {fileID: 7228540827156212029}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
