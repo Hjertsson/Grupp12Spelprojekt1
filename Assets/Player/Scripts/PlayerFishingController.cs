@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
@@ -19,6 +20,7 @@ public class PlayerFishingController : MonoBehaviour
     private GameObject PauseMenuObject;
     private bool paused = false;
 
+    public UnityEvent OnSceneChange;
     public void PauseGame()
     {
         paused = !paused;
@@ -69,6 +71,9 @@ public class PlayerFishingController : MonoBehaviour
     IEnumerator changeScene()
     {
         yield return new WaitForSeconds(1f);
+        //för transition anims
+        OnSceneChange.Invoke();
+        yield return new WaitForSeconds(1.5f);
         SceneManager.LoadScene("CombatScene");
     }
 
