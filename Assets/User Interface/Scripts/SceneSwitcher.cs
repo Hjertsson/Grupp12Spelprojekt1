@@ -19,4 +19,15 @@ public class SceneSwitcher : MonoBehaviour
         PlayerStatManager.Load();
         SceneManager.LoadScene("FishingScene");
     }
+
+    public void StartSceneDelay(string sceneName)
+    {
+        StartCoroutine(SwitchSceneDelay(sceneName));
+    }
+    IEnumerator SwitchSceneDelay(string sceneName)
+    {
+        yield return new WaitForSeconds(1f);
+        SceneManager.LoadScene(sceneName);
+    }
+    
 }
