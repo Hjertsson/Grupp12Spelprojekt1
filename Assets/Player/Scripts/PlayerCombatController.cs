@@ -9,16 +9,15 @@ public class PlayerCombatController : MonoBehaviour
     [SerializeField] private GameObject popUp;
     [SerializeField] private GameObject attackMenu;
 
-
-    //För DamageIndicators, ta bort om ni vill göra något annat :)
-    [SerializeField] private DamageIndicator playerAttackIndicator;
-    [SerializeField] private DamageIndicator enemyDamageIndicator;
+    [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
     FishPart selectedPart;
 
     public void TakeDamage(int amount)
     {
-        enemyDamageIndicator.AttackIndicator(amount);
+        // enemyDamageIndicator.AttackIndicator(amount);
+        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
+        indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
         if (PlayerStatManager.Health <= 0)
         {
@@ -31,12 +30,14 @@ public class PlayerCombatController : MonoBehaviour
 
     public void Miss()
     {
-        playerAttackIndicator.MissedIndicator();
+        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
+        indicator.Setup(0, true);
     }
 
     public void AttackIndicator(int damage)
     {
-        playerAttackIndicator.AttackIndicator(damage);
+        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
+        indicator.Setup(damage, false);
 
     }
 
@@ -61,9 +62,7 @@ public class PlayerCombatController : MonoBehaviour
         {
             if (Random.Range(0, 2) == 0)
             {
-                //För DamageIndicators
-                playerAttackIndicator.MissedIndicator();
-
+                Miss();
                 Debug.Log("attack failed");
                 return;
             }

@@ -1361,6 +1361,7 @@ MonoBehaviour:
   attackMenu: {fileID: 1397508268}
   playerAttackIndicator: {fileID: 1733986342}
   enemyDamageIndicator: {fileID: 898290368}
+  damageIndicatorPrefab: {fileID: 8216721877673767073, guid: 236960c3b7a1b4c4896b76391a293739, type: 3}
 --- !u!212 &522770058
 SpriteRenderer:
   serializedVersion: 2
