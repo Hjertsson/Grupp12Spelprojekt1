@@ -465,8 +465,8 @@ RectTransform:
   m_GameObject: {fileID: 116631170}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1124848622}
   - {fileID: 1266467496}
@@ -508,8 +508,8 @@ RectTransform:
   m_GameObject: {fileID: 166813323}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 2}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.65, y: 1.65, z: 1.65}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1126943954}
   - {fileID: 2122466869}
@@ -1931,8 +1931,8 @@ RectTransform:
   m_GameObject: {fileID: 1032630694}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 2}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.4, y: 1.4, z: 1.4}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1617830386}
   - {fileID: 1564194999}
@@ -2190,8 +2190,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 13.376648, y: 161.1319}
-  m_SizeDelta: {x: 1635.0001, y: 320}
+  m_AnchoredPosition: {x: 0.0000074357, y: 160}
+  m_SizeDelta: {x: 1580.9579, y: 320}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1126943955
 MonoBehaviour:
@@ -2279,7 +2279,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0.00030517578, y: 0, z: 0, w: 0}
+  m_margin: {x: 1.9303589, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -5021,7 +5021,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4734948762644544761, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8094399305995607678, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
       propertyPath: m_Pivot.x
