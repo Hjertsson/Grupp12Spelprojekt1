@@ -12,7 +12,7 @@ public class FishManager : MonoBehaviour
     }
     [SerializeField]
     List<WeightedFish> fishes;
-    public List<FishController> spawnedFishes;
+    public FishController spawnedFish;
     void Start()
     {
         List<GameObject> weightedList = new();
@@ -20,10 +20,10 @@ public class FishManager : MonoBehaviour
         {
             for (int i = 0; i < weightedFish.weight; i++)
             {
-                weightedList.Add(weightedFish.fishPrefab);   
+                weightedList.Add(weightedFish.fishPrefab);
             }
         }
-        var fish = Instantiate(weightedList[UnityEngine.Random.Range(0,weightedList.Count)]);
-        spawnedFishes.Add(fish.GetComponent<FishController>());
+        var fish = Instantiate(weightedList[UnityEngine.Random.Range(0, weightedList.Count)]);
+        spawnedFish = fish.GetComponent<FishController>();
     }
 }
