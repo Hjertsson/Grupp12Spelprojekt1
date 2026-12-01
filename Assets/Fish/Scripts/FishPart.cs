@@ -34,6 +34,7 @@ public class FishPart : MonoBehaviour
     }
     public void Damage(int damage)
     {
+        player.canAttack = false;
         if (Random.value < dodgeChance)
         {
             player.Miss();

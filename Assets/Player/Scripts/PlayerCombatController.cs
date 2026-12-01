@@ -12,9 +12,11 @@ public class PlayerCombatController : MonoBehaviour
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
     FishPart selectedPart;
+    public bool canAttack = true;
 
     public void TakeDamage(int amount)
     {
+        canAttack = true;
         // enemyDamageIndicator.AttackIndicator(amount);
         var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
         indicator.Setup(amount, false, true);
@@ -30,6 +32,7 @@ public class PlayerCombatController : MonoBehaviour
 
     public void Miss()
     {
+        canAttack = true;
         var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
         indicator.Setup(0, true);
     }
@@ -50,6 +53,7 @@ public class PlayerCombatController : MonoBehaviour
 
     public void Attack1()
     {
+        if (!canAttack) return;
         if (selectedPart)
         {
             selectedPart.Damage(1);
@@ -58,6 +62,7 @@ public class PlayerCombatController : MonoBehaviour
 
     public void Attack2()
     {
+        if (!canAttack) return;
         if (selectedPart)
         {
             if (Random.Range(0, 2) == 0)

@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using Unity.Mathematics;
@@ -25,7 +26,7 @@ public class FishController : MonoBehaviour
         healthText.text = "Health: " + Health + "/" + maxHealth;
     }
 
-    public bool TakeDamage(int amount)
+    public void TakeDamage(int amount)
     {
         Health -= amount;
         UpdateHealthText();
@@ -34,14 +35,15 @@ public class FishController : MonoBehaviour
             player.FishKilled(this);
             Destroy(gameObject);
             Debug.Log("FISH DESTROYED");
-            return true;
+            return;
         }
-        player.TakeDamage(Attack());
-        return false;
+        StartCoroutine(Attack());
     }
 
-    public int Attack()
+    public IEnumerator Attack()
     {
-        return damage;
+        //do an animation or something
+        yield return new WaitForSeconds(1f);
+        player.TakeDamage(damage);
     }
 }
