@@ -1359,9 +1359,8 @@ MonoBehaviour:
   fishManager: {fileID: 1539077156}
   popUp: {fileID: 1025713340}
   attackMenu: {fileID: 1397508268}
-  playerAttackIndicator: {fileID: 1733986342}
-  enemyDamageIndicator: {fileID: 898290368}
   damageIndicatorPrefab: {fileID: 8216721877673767073, guid: 236960c3b7a1b4c4896b76391a293739, type: 3}
+  canAttack: 1
 --- !u!212 &522770058
 SpriteRenderer:
   serializedVersion: 2
@@ -2138,7 +2137,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.007843138, g: 0.007843138, b: 0.03137255, a: 1}
+  m_BackGroundColor: {r: 0.007843138, g: 0.015686275, b: 0.023529414, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -5519,8 +5518,8 @@ Transform:
   m_GameObject: {fileID: 2119387782}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.3241592, y: -1.56, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.32416, y: -1.83, z: 0}
+  m_LocalScale: {x: 0.77903, y: 0.77903, z: 0.77903}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
