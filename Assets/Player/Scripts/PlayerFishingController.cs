@@ -18,7 +18,7 @@ public class PlayerFishingController : MonoBehaviour
     [SerializeField]
     ParticleSystem particleSystem;
     [SerializeField]
-    TMP_Text tmp_Text;
+    TMP_Text instructions_text;
 
     [SerializeField]
     private GameObject PauseMenuObject;
@@ -36,7 +36,7 @@ public class PlayerFishingController : MonoBehaviour
     
     void Start()
     {
-        tmp_Text.text = "Press SPACEBAR to start fishing";
+        instructions_text.text = "Press SPACEBAR to start fishing";
     }
 
     // Update is called once per frame
@@ -52,7 +52,7 @@ public class PlayerFishingController : MonoBehaviour
                 minigameActive = false;
                 animator.SetBool("isFishing",false);
                 animator.SetBool("isReeling",false);
-                tmp_Text.text = "You were to slow! The fish escaped!";
+                instructions_text.text = "You were to slow! The fish escaped! Press space to try again";
                 catchTime = 3;
                 return;
             }
@@ -99,7 +99,7 @@ public class PlayerFishingController : MonoBehaviour
                 minigameActive = false;
                 animator.SetBool("isFishing",false);
                 animator.SetBool("isReeling",false);
-                tmp_Text.text = "You reeled it in too early, try again!";
+                instructions_text.text = "You reeled it in too early, try again!";
                 catchTime = 3;
                 return;
             }
@@ -108,7 +108,7 @@ public class PlayerFishingController : MonoBehaviour
                 caught = true;
                 minigameActive = false;
                 minigameTimer = 0;
-                tmp_Text.text = "You caught a fish!";
+                instructions_text.text = "You caught a fish!";
                 animator.SetTrigger("caught");
                 StartCoroutine(changeScene());
                 return;
@@ -117,7 +117,7 @@ public class PlayerFishingController : MonoBehaviour
             {
                 fishing = true;
                 animator.SetBool("isFishing",true);
-                tmp_Text.text = "Press SPACEBAR when the fish bites";
+                instructions_text.text = "Press SPACEBAR when a fish bites";
             }
         }
     }
