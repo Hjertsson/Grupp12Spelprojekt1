@@ -95,7 +95,29 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   multiSpriteImportData: []
   layeredSpriteImportData:
-  - name: Head-alive
+  - name: Head-dead-hit
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 562
+      y: 979
+      width: 453
+      height: 338
+    spriteID: 9d5a15a01b8c90a4ebe782973bc063ff
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 562, y: 979}
+    spritePosition: {x: 106, y: 278}
+  - name: Head-dead-snap
     originalName: 
     pivot: {x: 0.5, y: 0.5}
     alignment: 0
@@ -105,9 +127,9 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 979
-      width: 440
-      height: 325
-    spriteID: 475149ed4af4690468f8a916702f6b3c
+      width: 550
+      height: 389
+    spriteID: df60701c6dc0a7540ae4fcffcb8f2a2a
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -116,6 +138,28 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 4, y: 979}
+    spritePosition: {x: 93, y: 231}
+  - name: Head-alive
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1023
+      y: 979
+      width: 440
+      height: 325
+    spriteID: ecafce221b95c434e97666c2b5dd125e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1023, y: 979}
     spritePosition: {x: 94, y: 294}
   - name: Body
     originalName: 
@@ -129,7 +173,7 @@ ScriptedImporter:
       y: 4
       width: 1845
       height: 967
-    spriteID: 0665fb6613f10ed4eb1149e7f19b37b1
+    spriteID: f9cbe66742c9ccb47b19e1bcc38f8860
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -187,32 +231,32 @@ ScriptedImporter:
   pSDLayerImportSetting: []
   psdLayers:
   - name: Head-dead-hit
-    spriteName: 
+    spriteName: Head-dead-hit
     isGroup: 0
     parentIndex: -1
-    spriteID: 68e8bb8ce42e52148aea165bff2140b1
-    layerID: 0
-    mosaicPosition: {x: 0, y: 0}
+    spriteID: 9d5a15a01b8c90a4ebe782973bc063ff
+    layerID: 5
+    mosaicPosition: {x: 562, y: 979}
     flatten: 0
-    isImported: 0
-    isVisible: 0
+    isImported: 1
+    isVisible: 1
   - name: Head-dead-snap
-    spriteName: 
+    spriteName: Head-dead-snap
     isGroup: 0
     parentIndex: -1
-    spriteID: c031f092e6b93ef4bbae753170587787
-    layerID: -946418996
-    mosaicPosition: {x: 0, y: 0}
+    spriteID: df60701c6dc0a7540ae4fcffcb8f2a2a
+    layerID: 4
+    mosaicPosition: {x: 4, y: 979}
     flatten: 0
-    isImported: 0
-    isVisible: 0
+    isImported: 1
+    isVisible: 1
   - name: Head-alive
     spriteName: Head-alive
     isGroup: 0
     parentIndex: -1
-    spriteID: 475149ed4af4690468f8a916702f6b3c
-    layerID: -2026859704
-    mosaicPosition: {x: 4, y: 979}
+    spriteID: ecafce221b95c434e97666c2b5dd125e
+    layerID: 3
+    mosaicPosition: {x: 1023, y: 979}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -220,8 +264,8 @@ ScriptedImporter:
     spriteName: Body
     isGroup: 0
     parentIndex: -1
-    spriteID: 0665fb6613f10ed4eb1149e7f19b37b1
-    layerID: -911352830
+    spriteID: f9cbe66742c9ccb47b19e1bcc38f8860
+    layerID: 2
     mosaicPosition: {x: 4, y: 4}
     flatten: 0
     isImported: 1
