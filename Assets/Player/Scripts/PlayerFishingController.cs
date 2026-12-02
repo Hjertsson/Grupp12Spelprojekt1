@@ -3,11 +3,13 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class PlayerFishingController : MonoBehaviour
 {
     bool fishing = false;
     bool minigameActive = false;
+    bool caught = false;
     float minigameTimer;
     [SerializeField]
     float catchTime = 3f;
@@ -15,6 +17,8 @@ public class PlayerFishingController : MonoBehaviour
     Animator animator;
     [SerializeField]
     ParticleSystem particleSystem;
+    [SerializeField]
+    TMP_Text tmp_Text;
 
     [SerializeField]
     private GameObject PauseMenuObject;
@@ -32,11 +36,13 @@ public class PlayerFishingController : MonoBehaviour
     
     void Start()
     {
+        tmp_Text.text = "Press SPACEBAR to start fishing";
     }
 
     // Update is called once per frame
     void Update()
     {
+        if(caught) return;
         if (minigameTimer > 0)
         {
             minigameTimer -= Time.deltaTime;
@@ -46,10 +52,12 @@ public class PlayerFishingController : MonoBehaviour
                 minigameActive = false;
                 animator.SetBool("isFishing",false);
                 animator.SetBool("isReeling",false);
+                tmp_Text.text = "You were to slow! The fish escaped!";
                 catchTime = 3;
                 return;
             }
         }
+
         if (fishing)
         {
             catchTime-=Time.deltaTime;
@@ -65,10 +73,8 @@ public class PlayerFishingController : MonoBehaviour
         particleSystem.Play();
         animator.SetTrigger("bite");
         animator.SetBool("isReeling",true);
-        Debug.Log("minigame start");
-        minigameTimer = 2;
         minigameActive = true;
-        
+        minigameTimer = 2;
         OnBite.Invoke();
     }
 
@@ -86,15 +92,32 @@ public class PlayerFishingController : MonoBehaviour
         if (context.performed)
         {
             Debug.Log("PRESSED");
+            if(caught) return;
+            if (!minigameActive && fishing)
+            {
+                fishing = false;
+                minigameActive = false;
+                animator.SetBool("isFishing",false);
+                animator.SetBool("isReeling",false);
+                tmp_Text.text = "You reeled it in too early, try again!";
+                catchTime = 3;
+                return;
+            }
             if (minigameActive && minigameTimer > 0)
             {
+                caught = true;
+                minigameActive = false;
+                minigameTimer = 0;
+                tmp_Text.text = "You caught a fish!";
                 animator.SetTrigger("caught");
                 StartCoroutine(changeScene());
+                return;
             }
             if (!fishing)
             {
                 fishing = true;
                 animator.SetBool("isFishing",true);
+                tmp_Text.text = "Press SPACEBAR when the fish bites";
             }
         }
     }
