@@ -23,7 +23,7 @@ public class FishManager : MonoBehaviour
                 weightedList.Add(weightedFish.fishPrefab);
             }
         }
-        var fish = Instantiate(weightedList[UnityEngine.Random.Range(0, weightedList.Count)]);
+        var fish = Instantiate(weightedList[UnityEngine.Random.Range(0, weightedList.Count)],transform);
         spawnedFish = fish.GetComponent<FishController>();
     }
 }
