@@ -4122,10 +4122,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishManager
   fishes:
-  - weight: 4
-    fishPrefab: {fileID: 916774194402490728, guid: d9f805c90f5a1944499e1e5586c2ffdd, type: 3}
   - weight: 1
-    fishPrefab: {fileID: 916774194402490728, guid: e7d8fde3ee3148e4483823b2969dc049, type: 3}
+    fishPrefab: {fileID: 9094413656793100177, guid: 822c5e9d3d4bfcd4db98204cde495f56, type: 3}
+  - weight: 4
+    fishPrefab: {fileID: 4847301159282783358, guid: 69dea98162e42f74693c853a86d4a0f7, type: 3}
   spawnedFish: {fileID: 0}
 --- !u!95 &1539077158
 Animator:
@@ -4135,7 +4135,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1539077154}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 787eed62b88d52145a0081ec7fd492af, type: 2}
   m_CullingMode: 0
