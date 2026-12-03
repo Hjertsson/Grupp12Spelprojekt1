@@ -157,10 +157,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Text text text
+  m_text: "Unknown airplanes have been spotted roaming around the areas of northern
+    Abeltofvt. \n\nThe government has not been able to identify the origin of these
+    planes yet but has issued a warning to all residents in the area.\r\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
-  m_sharedMaterial: {fileID: -2372311692702725561, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: acc63be657c4d2b4ab5ac3e8edc2cade, type: 2}
+  m_sharedMaterial: {fileID: -4746408299271697576, guid: acc63be657c4d2b4ab5ac3e8edc2cade, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -184,13 +186,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2.8
-  m_fontSizeBase: 2.8
+  m_fontSize: 3.97
+  m_fontSizeBase: 3.97
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -257,7 +259,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -2372311692702725561, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
+  - {fileID: -4746408299271697576, guid: acc63be657c4d2b4ab5ac3e8edc2cade, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -364,9 +366,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: -1340939363388327603, guid: 914c327c0e022cd46a4e2eeea1be369e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -385,8 +387,8 @@ Transform:
   m_GameObject: {fileID: 182618370}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.4751, y: 1.0204, z: 0}
-  m_LocalScale: {x: 3.6088, y: 2.2849, z: 1}
+  m_LocalPosition: {x: -1.55, y: 1.16, z: 0}
+  m_LocalScale: {x: 0.89899045, y: 0.91158366, z: 0.39896}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 870695535}
@@ -408,7 +410,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &368685202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -770,7 +772,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &393023956
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1592,10 +1594,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Text text text
+  m_text: '"We strongly advise all residents to stay in their homes until further
+    notice as we have no clear understanding of the threat of these planes".'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
-  m_sharedMaterial: {fileID: -2372311692702725561, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: acc63be657c4d2b4ab5ac3e8edc2cade, type: 2}
+  m_sharedMaterial: {fileID: -4746408299271697576, guid: acc63be657c4d2b4ab5ac3e8edc2cade, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1619,13 +1622,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2.8
-  m_fontSizeBase: 2.8
+  m_fontSize: 3.18
+  m_fontSizeBase: 3.18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -1692,7 +1695,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -2372311692702725561, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
+  - {fileID: -4746408299271697576, guid: acc63be657c4d2b4ab5ac3e8edc2cade, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1773,10 +1776,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: headline
+  m_text: 'BREAKING NEWS! '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
-  m_sharedMaterial: {fileID: -2372311692702725561, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f8cac0c3bbe3bdc4aa1e88ecd20e601e, type: 2}
+  m_sharedMaterial: {fileID: 91847678976175885, guid: f8cac0c3bbe3bdc4aa1e88ecd20e601e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1800,8 +1803,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 6.03
-  m_fontSizeBase: 6.03
+  m_fontSize: 5.9
+  m_fontSizeBase: 5.9
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1873,7 +1876,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -2372311692702725561, guid: 16f07e13611e0be4a99830db783bf98b, type: 2}
+  - {fileID: 91847678976175885, guid: f8cac0c3bbe3bdc4aa1e88ecd20e601e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
