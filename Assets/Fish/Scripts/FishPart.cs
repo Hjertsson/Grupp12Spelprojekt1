@@ -53,6 +53,7 @@ public class FishPart : MonoBehaviour
             //for when the parts are actually separate parts on the fish.
             // Destroy(this.part);
             Destroy(gameObject);
+            player.PartSelect(null);
         }
         controller.TakeDamage(damage);
     }

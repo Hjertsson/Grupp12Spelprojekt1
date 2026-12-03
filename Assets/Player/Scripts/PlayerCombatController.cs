@@ -1,5 +1,8 @@
+using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using Random = UnityEngine.Random;
 
 public class PlayerCombatController : MonoBehaviour
 {
@@ -7,20 +10,28 @@ public class PlayerCombatController : MonoBehaviour
     FishManager fishManager;
 
     [SerializeField] private GameObject popUp;
+    [SerializeField] private GameObject combatCanvas;
     [SerializeField] private GameObject attackMenu;
-
+    [SerializeField] private TMP_Text HealthText;
+    
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
     FishPart selectedPart;
     public bool canAttack = true;
 
+    private void Start()
+    {
+        HealthText.text = PlayerStatManager.Health + "/" + PlayerStatManager.MaxHealth;
+    }
+
     public void TakeDamage(int amount)
     {
         canAttack = true;
         // enemyDamageIndicator.AttackIndicator(amount);
-        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
+        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
+        HealthText.text = PlayerStatManager.Health + "/"+PlayerStatManager.MaxHealth;
         if (PlayerStatManager.Health <= 0)
         {
             PlayerStatManager.Reset();
@@ -33,13 +44,13 @@ public class PlayerCombatController : MonoBehaviour
     public void Miss()
     {
         canAttack = true;
-        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
+        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(0, true);
     }
 
     public void AttackIndicator(int damage)
     {
-        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
+        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(damage, false);
 
     }
@@ -48,7 +59,7 @@ public class PlayerCombatController : MonoBehaviour
     {
         PlayerStatManager.FishesCaught++;
         popUp.SetActive(true);
-        attackMenu.SetActive(false);
+        combatCanvas.SetActive(false);
     }
 
     public void Attack1()
@@ -100,6 +111,7 @@ public class PlayerCombatController : MonoBehaviour
 
     public void PartSelect(FishPart fishPart)
     {
+        attackMenu.SetActive(fishPart != null);
         selectedPart = fishPart;
     }
 }
