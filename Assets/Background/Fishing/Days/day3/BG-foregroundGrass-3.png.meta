@@ -106,7 +106,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -165,10 +165,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 244
-        height: 408
+        width: 709
+        height: 450
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -182,103 +182,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BG-foregroundGrass-3_1
-      rect:
-        serializedVersion: 2
-        x: 53
-        y: 348
-        width: 19
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c23c8310e8e78fcf0800000000000000
-      internalID: -218285433556516052
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_2
-      rect:
-        serializedVersion: 2
-        x: 175
-        y: 366
-        width: 10
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2d67449d04860900800000000000000
-      internalID: 650352390058765611
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_3
-      rect:
-        serializedVersion: 2
-        x: 412
-        y: 340
-        width: 44
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d5824f1c2cedf25c0800000000000000
-      internalID: -4237923796273321891
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_4
-      rect:
-        serializedVersion: 2
-        x: 478
-        y: 319
-        width: 20
-        height: 80
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 413b90727d35ab470800000000000000
-      internalID: 8411127437605843732
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: BG-foregroundGrass-3_5
       rect:
         serializedVersion: 2
-        x: 1629
+        x: 1362
         y: 0
-        width: 291
-        height: 391
+        width: 558
+        height: 456
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -292,314 +204,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BG-foregroundGrass-3_6
-      rect:
-        serializedVersion: 2
-        x: 1689
-        y: 377
-        width: 7
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 51e203b76d84b5d00800000000000000
-      internalID: 962443031400689173
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_7
-      rect:
-        serializedVersion: 2
-        x: 1797
-        y: 389
-        width: 15
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d72358807e173f9a0800000000000000
-      internalID: -6200487024864710019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_8
-      rect:
-        serializedVersion: 2
-        x: 1826
-        y: 387
-        width: 6
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5b1fd9348fc36e5c0800000000000000
-      internalID: -4186591766610316875
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_9
-      rect:
-        serializedVersion: 2
-        x: 1542
-        y: 336
-        width: 13
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 33ef610a06ca1cd30800000000000000
-      internalID: 4450027437821460019
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_10
-      rect:
-        serializedVersion: 2
-        x: 221
-        y: 0
-        width: 226
-        height: 334
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8af82d63aa03a59c0800000000000000
-      internalID: -3937781416559734872
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_11
-      rect:
-        serializedVersion: 2
-        x: 1512
-        y: 257
-        width: 16
-        height: 74
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 377afc66ec40616d0800000000000000
-      internalID: -3020221215570679949
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_12
-      rect:
-        serializedVersion: 2
-        x: 1527
-        y: 279
-        width: 7
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e13fdff9e1bb39df0800000000000000
-      internalID: -174590220329684194
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_13
-      rect:
-        serializedVersion: 2
-        x: 1534
-        y: 304
-        width: 7
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5a56036f7bbfc14b0800000000000000
-      internalID: -5468219080006670939
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_14
-      rect:
-        serializedVersion: 2
-        x: 596
-        y: 161
-        width: 51
-        height: 141
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ac7ce8016de56c070800000000000000
-      internalID: 8126286851130443722
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_15
-      rect:
-        serializedVersion: 2
-        x: 1371
-        y: 278
-        width: 6
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 396c151567b6cc2a0800000000000000
-      internalID: -6715874788401625453
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_16
-      rect:
-        serializedVersion: 2
-        x: 1417
-        y: 193
-        width: 22
-        height: 107
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2dd4f4b22452b1e30800000000000000
-      internalID: 4475211620847406546
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_17
-      rect:
-        serializedVersion: 2
-        x: 393
-        y: 0
-        width: 91
-        height: 277
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 96572dd04db459810800000000000000
-      internalID: 1771405402577204585
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_18
-      rect:
-        serializedVersion: 2
-        x: 506
-        y: 0
-        width: 152
-        height: 252
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5c312c1f81f57550800000000000000
-      internalID: 6158093662453578844
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG-foregroundGrass-3_19
-      rect:
-        serializedVersion: 2
-        x: 1519
-        y: 234
-        width: 6
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5f7235a8b1b9fa260800000000000000
-      internalID: 7111072879228430325
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: BG-foregroundGrass-3_20
       rect:
         serializedVersion: 2
@@ -608,7 +212,7 @@ TextureImporter:
         width: 29
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
