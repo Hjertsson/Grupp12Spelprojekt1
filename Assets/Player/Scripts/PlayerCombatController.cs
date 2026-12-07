@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -13,7 +14,7 @@ public class PlayerCombatController : MonoBehaviour
     [SerializeField] private GameObject combatCanvas;
     [SerializeField] private GameObject attackMenu;
     [SerializeField] private TMP_Text HealthText;
-    
+
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
     FishPart selectedPart;
@@ -31,7 +32,7 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
-        HealthText.text = PlayerStatManager.Health + "/"+PlayerStatManager.MaxHealth;
+        HealthText.text = PlayerStatManager.Health + "/" + PlayerStatManager.MaxHealth;
         if (PlayerStatManager.Health <= 0)
         {
             PlayerStatManager.Reset();
@@ -41,11 +42,12 @@ public class PlayerCombatController : MonoBehaviour
         }
     }
 
-    public void Miss()
+    public IEnumerator Miss()
     {
-        canAttack = true;
-        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
+        var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
         indicator.Setup(0, true);
+        yield return new WaitForSeconds(1);
+        canAttack = true;
     }
 
     public void AttackIndicator(int damage)
@@ -78,7 +80,8 @@ public class PlayerCombatController : MonoBehaviour
         {
             if (Random.Range(0, 2) == 0)
             {
-                Miss();
+                canAttack = false;
+                StartCoroutine(Miss());
                 Debug.Log("attack failed");
                 return;
             }

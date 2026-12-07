@@ -37,7 +37,7 @@ public class FishPart : MonoBehaviour
         player.canAttack = false;
         if (Random.value < dodgeChance)
         {
-            player.Miss();
+            StartCoroutine(player.Miss());
             return;
         }
         player.AttackIndicator(damage);
