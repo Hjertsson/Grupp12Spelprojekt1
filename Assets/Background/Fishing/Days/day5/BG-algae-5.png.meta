@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: ca76fec80bb6bbf4cb154850da66fd01
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1673103654697466767
+    second: BG-algae-5_0
+  - first:
+      213: -1707894882478132262
+    second: BG-algae-5_1
+  - first:
+      213: -229946779700257656
+    second: BG-algae-5_2
+  - first:
+      213: 5487085313427008608
+    second: BG-algae-5_3
+  - first:
+      213: -7470857656401865359
+    second: BG-algae-5_4
+  - first:
+      213: -2466224930311925764
+    second: BG-algae-5_5
+  - first:
+      213: 8417871763889082631
+    second: BG-algae-5_6
+  - first:
+      213: -6983706668298225610
+    second: BG-algae-5_7
+  - first:
+      213: -7150582524950246570
+    second: BG-algae-5_8
+  - first:
+      213: -2228178625011141102
+    second: BG-algae-5_9
+  - first:
+      213: -5385913696165486171
+    second: BG-algae-5_10
+  - first:
+      213: 7075250802274842962
+    second: BG-algae-5_11
+  - first:
+      213: -7848136023639911294
+    second: BG-algae-5_12
+  - first:
+      213: -437890039583217374
+    second: BG-algae-5_13
+  - first:
+      213: 6300658115106600045
+    second: BG-algae-5_14
+  - first:
+      213: -778686993198712618
+    second: BG-algae-5_15
+  - first:
+      213: -1174451701872126914
+    second: BG-algae-5_16
+  - first:
+      213: 6347435541185699978
+    second: BG-algae-5_17
+  - first:
+      213: -4375673797071734773
+    second: BG-algae-5_18
+  - first:
+      213: 7486263898823475338
+    second: BG-algae-5_19
+  - first:
+      213: 5258198248093576644
+    second: BG-algae-5_20
+  - first:
+      213: 5273920460910518202
+    second: BG-algae-5_21
+  - first:
+      213: -4895513650802072466
+    second: BG-algae-5_22
+  - first:
+      213: 2251278173476961095
+    second: BG-algae-5_23
+  - first:
+      213: -1922624752829703770
+    second: BG-algae-5_24
+  - first:
+      213: 667360200457048571
+    second: BG-algae-5_25
+  - first:
+      213: -6240582062323529076
+    second: BG-algae-5_26
+  - first:
+      213: -6221658407438171996
+    second: BG-algae-5_27
+  - first:
+      213: 5690469356609301909
+    second: BG-algae-5_28
+  - first:
+      213: -1328180096163925960
+    second: BG-algae-5_29
+  - first:
+      213: 5797536335116975473
+    second: BG-algae-5_30
+  - first:
+      213: -1911391830572569381
+    second: BG-algae-5_31
+  - first:
+      213: -2839145300377097711
+    second: BG-algae-5_32
+  - first:
+      213: 4450157619651266421
+    second: BG-algae-5_33
+  - first:
+      213: 8333588098058137345
+    second: BG-algae-5_34
+  - first:
+      213: 5756756702052113016
+    second: BG-algae-5_35
+  - first:
+      213: -8606145854110620104
+    second: BG-algae-5_36
+  - first:
+      213: -7254111028618822558
+    second: BG-algae-5_37
+  - first:
+      213: 2695453429316945520
+    second: BG-algae-5_38
+  - first:
+      213: 6249651106287448059
+    second: BG-algae-5_39
+  - first:
+      213: 6385149705678868454
+    second: BG-algae-5_40
+  - first:
+      213: 6011655918313064959
+    second: BG-algae-5_41
+  - first:
+      213: -7864053185988676551
+    second: BG-algae-5_42
+  - first:
+      213: 1822019320192738400
+    second: BG-algae-5_43
+  - first:
+      213: 6765599833854909283
+    second: BG-algae-5_44
+  - first:
+      213: -4637028800806524702
+    second: BG-algae-5_45
+  - first:
+      213: -6589343643863237615
+    second: BG-algae-5_46
+  - first:
+      213: -1635333083075756177
+    second: BG-algae-5_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG-algae-5_0
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 426
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b76a2d8ee083710800000000000000
+      internalID: 1673103654697466767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_1
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 441
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3fe2837a65c48e0800000000000000
+      internalID: -1707894882478132262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_2
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 422
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c98b64f901fccf0800000000000000
+      internalID: -229946779700257656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_3
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 435
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c641f450b062c40800000000000000
+      internalID: 5487085313427008608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_4
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 429
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175d8a63b8e225890800000000000000
+      internalID: -7470857656401865359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_5
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 427
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff8b841e7536cdd0800000000000000
+      internalID: -2466224930311925764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_6
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 431
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701566bf4c942d470800000000000000
+      internalID: 8417871763889082631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_7
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 428
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638be8459c3e41f90800000000000000
+      internalID: -6983706668298225610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_8
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 431
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b8937341704cc90800000000000000
+      internalID: -7150582524950246570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_9
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 420
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216b710985be311e0800000000000000
+      internalID: -2228178625011141102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1252577046145b0800000000000000
+      internalID: -5385913696165486171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_11
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 424
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259b36e4e17503260800000000000000
+      internalID: 7075250802274842962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_12
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 425
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2841ff12ed1d51390800000000000000
+      internalID: -7848136023639911294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_13
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 419
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229e5fb345d4ce9f0800000000000000
+      internalID: -437890039583217374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_14
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 431
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d647c126c2f607750800000000000000
+      internalID: 6300658115106600045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_15
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 420
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d87c2b2e4c8135f0800000000000000
+      internalID: -778686993198712618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_16
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 427
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e341f00566283bfe0800000000000000
+      internalID: -1174451701872126914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_17
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 418
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80201b9efe961850800000000000000
+      internalID: 6347435541185699978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_18
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 411
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08fd886ddb7643c0800000000000000
+      internalID: -4375673797071734773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_19
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 415
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8044302a5d84e760800000000000000
+      internalID: 7486263898823475338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_20
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 415
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cde230927fd8f840800000000000000
+      internalID: 5258198248093576644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_21
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 417
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf5c3e77bab03940800000000000000
+      internalID: 5273920460910518202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_22
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 412
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64eddaa544af0cb0800000000000000
+      internalID: -4895513650802072466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_23
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 414
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b3fac22952e3f10800000000000000
+      internalID: 2251278173476961095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_24
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 417
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9563b49f67155e0800000000000000
+      internalID: -1922624752829703770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_25
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 416
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1d9750190f24900800000000000000
+      internalID: 667360200457048571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_26
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 415
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a0887adaff469a0800000000000000
+      internalID: -6240582062323529076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_27
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 416
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a043d664aa38a9a0800000000000000
+      internalID: -6221658407438171996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_28
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 420
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d61fdfabb98fe40800000000000000
+      internalID: 5690469356609301909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_29
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 416
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830b7625d3b519de0800000000000000
+      internalID: -1328180096163925960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_30
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 416
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d3113849cf47050800000000000000
+      internalID: 5797536335116975473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_31
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 421
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc6320d14f5975e0800000000000000
+      internalID: -1911391830572569381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_32
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 412
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11aad4944645998d0800000000000000
+      internalID: -2839145300377097711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_33
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 409
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577cfc1f6c222cd30800000000000000
+      internalID: 4450157619651266421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_34
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 402
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fad21d83ad6a370800000000000000
+      internalID: 8333588098058137345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_35
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 412
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a5a2c48bb14ef40800000000000000
+      internalID: 5756756702052113016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_36
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 414
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836298861f3d09880800000000000000
+      internalID: -8606145854110620104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_37
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 412
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c7ee11478345b90800000000000000
+      internalID: -7254111028618822558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_38
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 412
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0768b03ec9c286520800000000000000
+      internalID: 2695453429316945520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_39
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 410
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffe360b1983bb650800000000000000
+      internalID: 6249651106287448059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_40
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 407
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efcdacc3db9c9850800000000000000
+      internalID: 6385149705678868454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_41
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 410
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9cce2e431bd6350800000000000000
+      internalID: 6011655918313064959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_42
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 413
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934bd5afa454dd290800000000000000
+      internalID: -7864053185988676551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_43
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 410
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064acf11bec194910800000000000000
+      internalID: 1822019320192738400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_44
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 408
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b1d55043d34ed50800000000000000
+      internalID: 6765599833854909283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_45
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 404
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8ebaaafd6f5afb0800000000000000
+      internalID: -4637028800806524702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_46
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 410
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cbd842ed2fd84a0800000000000000
+      internalID: -6589343643863237615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-algae-5_47
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 411
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f33dda9312e49e0800000000000000
+      internalID: -1635333083075756177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG-algae-5_0: 1673103654697466767
+      BG-algae-5_1: -1707894882478132262
+      BG-algae-5_10: -5385913696165486171
+      BG-algae-5_11: 7075250802274842962
+      BG-algae-5_12: -7848136023639911294
+      BG-algae-5_13: -437890039583217374
+      BG-algae-5_14: 6300658115106600045
+      BG-algae-5_15: -778686993198712618
+      BG-algae-5_16: -1174451701872126914
+      BG-algae-5_17: 6347435541185699978
+      BG-algae-5_18: -4375673797071734773
+      BG-algae-5_19: 7486263898823475338
+      BG-algae-5_2: -229946779700257656
+      BG-algae-5_20: 5258198248093576644
+      BG-algae-5_21: 5273920460910518202
+      BG-algae-5_22: -4895513650802072466
+      BG-algae-5_23: 2251278173476961095
+      BG-algae-5_24: -1922624752829703770
+      BG-algae-5_25: 667360200457048571
+      BG-algae-5_26: -6240582062323529076
+      BG-algae-5_27: -6221658407438171996
+      BG-algae-5_28: 5690469356609301909
+      BG-algae-5_29: -1328180096163925960
+      BG-algae-5_3: 5487085313427008608
+      BG-algae-5_30: 5797536335116975473
+      BG-algae-5_31: -1911391830572569381
+      BG-algae-5_32: -2839145300377097711
+      BG-algae-5_33: 4450157619651266421
+      BG-algae-5_34: 8333588098058137345
+      BG-algae-5_35: 5756756702052113016
+      BG-algae-5_36: -8606145854110620104
+      BG-algae-5_37: -7254111028618822558
+      BG-algae-5_38: 2695453429316945520
+      BG-algae-5_39: 6249651106287448059
+      BG-algae-5_4: -7470857656401865359
+      BG-algae-5_40: 6385149705678868454
+      BG-algae-5_41: 6011655918313064959
+      BG-algae-5_42: -7864053185988676551
+      BG-algae-5_43: 1822019320192738400
+      BG-algae-5_44: 6765599833854909283
+      BG-algae-5_45: -4637028800806524702
+      BG-algae-5_46: -6589343643863237615
+      BG-algae-5_47: -1635333083075756177
+      BG-algae-5_5: -2466224930311925764
+      BG-algae-5_6: 8417871763889082631
+      BG-algae-5_7: -6983706668298225610
+      BG-algae-5_8: -7150582524950246570
+      BG-algae-5_9: -2228178625011141102
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

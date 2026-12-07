@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 1c69c78ef70f17c42ac4769fbfb62da0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5836394936967235808
+    second: BG-bombSmoke_0
+  - first:
+      213: 3102799160470774058
+    second: BG-bombSmoke_1
+  - first:
+      213: 6287668022757832839
+    second: BG-bombSmoke_2
+  - first:
+      213: -8511650151388033177
+    second: BG-bombSmoke_3
+  - first:
+      213: -8747040091668736763
+    second: BG-bombSmoke_4
+  - first:
+      213: 6116392987946661032
+    second: BG-bombSmoke_5
+  - first:
+      213: -3152810842308525093
+    second: BG-bombSmoke_6
+  - first:
+      213: 1864408195940977415
+    second: BG-bombSmoke_7
+  - first:
+      213: 1824702641505751768
+    second: BG-bombSmoke_8
+  - first:
+      213: -5128869643423472478
+    second: BG-bombSmoke_9
+  - first:
+      213: 5136278216386426861
+    second: BG-bombSmoke_10
+  - first:
+      213: -2428521966799250028
+    second: BG-bombSmoke_11
+  - first:
+      213: 3955580046220055413
+    second: BG-bombSmoke_12
+  - first:
+      213: -6677258507874908628
+    second: BG-bombSmoke_13
+  - first:
+      213: 6936178799130981415
+    second: BG-bombSmoke_14
+  - first:
+      213: -6256997124213628834
+    second: BG-bombSmoke_15
+  - first:
+      213: 2620861571303863039
+    second: BG-bombSmoke_16
+  - first:
+      213: -3142200368690775882
+    second: BG-bombSmoke_17
+  - first:
+      213: 18495205891007876
+    second: BG-bombSmoke_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG-bombSmoke_0
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 937
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e802dac54a0ff050800000000000000
+      internalID: 5836394936967235808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_1
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 603
+        width: 327
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21ad39a56b5f0b20800000000000000
+      internalID: 3102799160470774058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_2
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 965
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7883012d0c8424750800000000000000
+      internalID: 6287668022757832839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_3
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 924
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fcd12b84b80e980800000000000000
+      internalID: -8511650151388033177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_4
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 907
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5051cf361654c9680800000000000000
+      internalID: -8747040091668736763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_5
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 866
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a43049340bc1e450800000000000000
+      internalID: 6116392987946661032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_6
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 879
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd343344e37fe34d0800000000000000
+      internalID: -3152810842308525093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_7
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 833
+        width: 45
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b836b4065bfd910800000000000000
+      internalID: 1864408195940977415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_8
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 840
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2daaf7265a25910800000000000000
+      internalID: 1824702641505751768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_9
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 771
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4a574bb3892d8b0800000000000000
+      internalID: -5128869643423472478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_10
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 795
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de73a4b13d9b74740800000000000000
+      internalID: 5136278216386426861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_11
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 692
+        width: 44
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d92b753282c4ed0800000000000000
+      internalID: -2428521966799250028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_12
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 692
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573d19f281b05e630800000000000000
+      internalID: 3955580046220055413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_13
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 710
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2649a4c3cc9553a0800000000000000
+      internalID: -6677258507874908628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_14
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 724
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7243ccc4ed1424060800000000000000
+      internalID: 6936178799130981415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_15
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 701
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e502b9a344eaa29a0800000000000000
+      internalID: -6256997124213628834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_16
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 724
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2f90396bb2f5420800000000000000
+      internalID: 2620861571303863039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_17
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 692
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8b51ba969a464d0800000000000000
+      internalID: -3142200368690775882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-bombSmoke_18
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 686
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4856e21ba45b14000800000000000000
+      internalID: 18495205891007876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG-bombSmoke_0: 5836394936967235808
+      BG-bombSmoke_1: 3102799160470774058
+      BG-bombSmoke_10: 5136278216386426861
+      BG-bombSmoke_11: -2428521966799250028
+      BG-bombSmoke_12: 3955580046220055413
+      BG-bombSmoke_13: -6677258507874908628
+      BG-bombSmoke_14: 6936178799130981415
+      BG-bombSmoke_15: -6256997124213628834
+      BG-bombSmoke_16: 2620861571303863039
+      BG-bombSmoke_17: -3142200368690775882
+      BG-bombSmoke_18: 18495205891007876
+      BG-bombSmoke_2: 6287668022757832839
+      BG-bombSmoke_3: -8511650151388033177
+      BG-bombSmoke_4: -8747040091668736763
+      BG-bombSmoke_5: 6116392987946661032
+      BG-bombSmoke_6: -3152810842308525093
+      BG-bombSmoke_7: 1864408195940977415
+      BG-bombSmoke_8: 1824702641505751768
+      BG-bombSmoke_9: -5128869643423472478
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

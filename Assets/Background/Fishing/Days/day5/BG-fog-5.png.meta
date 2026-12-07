@@ -1,0 +1,2327 @@
+fileFormatVersion: 2
+guid: 20501b31d51b00c49a3f342e325ed484
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2622880599942371744
+    second: BG-fog-5_0
+  - first:
+      213: -8558400054983127886
+    second: BG-fog-5_1
+  - first:
+      213: 4636719214400574190
+    second: BG-fog-5_2
+  - first:
+      213: -4197815698938587718
+    second: BG-fog-5_3
+  - first:
+      213: -8478572727913967876
+    second: BG-fog-5_4
+  - first:
+      213: -1416272069182411450
+    second: BG-fog-5_5
+  - first:
+      213: -11713094285704402
+    second: BG-fog-5_6
+  - first:
+      213: -5671984703437745015
+    second: BG-fog-5_7
+  - first:
+      213: -7281641145935826939
+    second: BG-fog-5_8
+  - first:
+      213: 5449100231286755531
+    second: BG-fog-5_9
+  - first:
+      213: 3321484647463075138
+    second: BG-fog-5_10
+  - first:
+      213: 4538368449993358509
+    second: BG-fog-5_11
+  - first:
+      213: -604247835137380505
+    second: BG-fog-5_12
+  - first:
+      213: 8488538224315898760
+    second: BG-fog-5_13
+  - first:
+      213: 657515035364349170
+    second: BG-fog-5_14
+  - first:
+      213: -7977994470590260090
+    second: BG-fog-5_15
+  - first:
+      213: -2771775119084023147
+    second: BG-fog-5_16
+  - first:
+      213: -5427485785184540613
+    second: BG-fog-5_17
+  - first:
+      213: 8685269588134964723
+    second: BG-fog-5_18
+  - first:
+      213: 2245359072123907425
+    second: BG-fog-5_19
+  - first:
+      213: -4788885909884575703
+    second: BG-fog-5_20
+  - first:
+      213: -1706025654470195891
+    second: BG-fog-5_21
+  - first:
+      213: -3627670140480241286
+    second: BG-fog-5_22
+  - first:
+      213: 3899191754045959350
+    second: BG-fog-5_23
+  - first:
+      213: -8044801961932819481
+    second: BG-fog-5_24
+  - first:
+      213: 6282016051697458824
+    second: BG-fog-5_25
+  - first:
+      213: -710533974371390054
+    second: BG-fog-5_26
+  - first:
+      213: -3688308920536969956
+    second: BG-fog-5_27
+  - first:
+      213: 2976745862536225662
+    second: BG-fog-5_28
+  - first:
+      213: -7148349848935747048
+    second: BG-fog-5_29
+  - first:
+      213: 6863431632871682403
+    second: BG-fog-5_30
+  - first:
+      213: 5703697703304816102
+    second: BG-fog-5_31
+  - first:
+      213: -5374936820999434465
+    second: BG-fog-5_32
+  - first:
+      213: 4322863933219871028
+    second: BG-fog-5_33
+  - first:
+      213: -2860597045894240739
+    second: BG-fog-5_34
+  - first:
+      213: 3589502247591298936
+    second: BG-fog-5_35
+  - first:
+      213: 4404173480174186469
+    second: BG-fog-5_36
+  - first:
+      213: -4962094628720944583
+    second: BG-fog-5_37
+  - first:
+      213: 8087547826778954658
+    second: BG-fog-5_38
+  - first:
+      213: 3188059554133791787
+    second: BG-fog-5_39
+  - first:
+      213: -5976190787420271813
+    second: BG-fog-5_40
+  - first:
+      213: -7336631665245198183
+    second: BG-fog-5_41
+  - first:
+      213: 4643327069261813868
+    second: BG-fog-5_42
+  - first:
+      213: 5878102739285169449
+    second: BG-fog-5_43
+  - first:
+      213: -3527963539277243983
+    second: BG-fog-5_44
+  - first:
+      213: -3080303900912007997
+    second: BG-fog-5_45
+  - first:
+      213: -5020254603440798293
+    second: BG-fog-5_46
+  - first:
+      213: 48734891423944615
+    second: BG-fog-5_47
+  - first:
+      213: -252724551374131100
+    second: BG-fog-5_48
+  - first:
+      213: -1478500444070859326
+    second: BG-fog-5_49
+  - first:
+      213: -3075732816315913506
+    second: BG-fog-5_50
+  - first:
+      213: -408750507096461502
+    second: BG-fog-5_51
+  - first:
+      213: -9043297834406047944
+    second: BG-fog-5_52
+  - first:
+      213: 8767550390641915500
+    second: BG-fog-5_53
+  - first:
+      213: -7959333675819374583
+    second: BG-fog-5_54
+  - first:
+      213: -690504326362626777
+    second: BG-fog-5_55
+  - first:
+      213: -2155516044089676055
+    second: BG-fog-5_56
+  - first:
+      213: 7962318510407297876
+    second: BG-fog-5_57
+  - first:
+      213: 7882946182526849669
+    second: BG-fog-5_58
+  - first:
+      213: 8537767851068953256
+    second: BG-fog-5_59
+  - first:
+      213: 4233323108608876630
+    second: BG-fog-5_60
+  - first:
+      213: 1661581843555946839
+    second: BG-fog-5_61
+  - first:
+      213: 4311136005469868130
+    second: BG-fog-5_62
+  - first:
+      213: 2368342874728757711
+    second: BG-fog-5_63
+  - first:
+      213: -7256928539653462774
+    second: BG-fog-5_64
+  - first:
+      213: 8110555764931418413
+    second: BG-fog-5_65
+  - first:
+      213: 3526362602612753297
+    second: BG-fog-5_66
+  - first:
+      213: 1161521478044606488
+    second: BG-fog-5_67
+  - first:
+      213: -3647752459996218041
+    second: BG-fog-5_68
+  - first:
+      213: -7359935270614566118
+    second: BG-fog-5_69
+  - first:
+      213: -2661069721242398270
+    second: BG-fog-5_70
+  - first:
+      213: 3234090629537223987
+    second: BG-fog-5_71
+  - first:
+      213: -9088106446067459855
+    second: BG-fog-5_72
+  - first:
+      213: -4895076394318738792
+    second: BG-fog-5_73
+  - first:
+      213: 64842598866039452
+    second: BG-fog-5_74
+  - first:
+      213: -5131504861110828321
+    second: BG-fog-5_75
+  - first:
+      213: -5738141064548773827
+    second: BG-fog-5_76
+  - first:
+      213: 1584415595464371141
+    second: BG-fog-5_77
+  - first:
+      213: 9091080054049149722
+    second: BG-fog-5_78
+  - first:
+      213: 8614403151156648849
+    second: BG-fog-5_79
+  - first:
+      213: 8734381947707845488
+    second: BG-fog-5_80
+  - first:
+      213: -3072738577999036973
+    second: BG-fog-5_81
+  - first:
+      213: 7440648829444703302
+    second: BG-fog-5_82
+  - first:
+      213: -6166477314949638929
+    second: BG-fog-5_83
+  - first:
+      213: 6451000747840204477
+    second: BG-fog-5_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG-fog-5_0
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 243
+        width: 1536
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a914df4208566420800000000000000
+      internalID: 2622880599942371744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_1
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 660
+        width: 56
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc0c0d8e747a3980800000000000000
+      internalID: -8558400054983127886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_2
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 655
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee213912f8fe85040800000000000000
+      internalID: 4636719214400574190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_3
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 658
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab51530ecdc5eb5c0800000000000000
+      internalID: -4197815698938587718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_4
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 668
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe8f5e760f065a80800000000000000
+      internalID: -8478572727913967876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_5
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 642
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d231b8e04685ce0800000000000000
+      internalID: -1416272069182411450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_6
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 647
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2341e7b00366dff0800000000000000
+      internalID: -11713094285704402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_7
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 648
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984d424b6ff0941b0800000000000000
+      internalID: -5671984703437745015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_8
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 652
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50070a225f962fa90800000000000000
+      internalID: -7281641145935826939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_9
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 664
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0985f2ac71f9b40800000000000000
+      internalID: 5449100231286755531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_10
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 659
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d33fa50b8481e20800000000000000
+      internalID: 3321484647463075138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_11
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 659
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacb1b95f068bfe30800000000000000
+      internalID: 4538368449993358509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_12
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 652
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f665e9bc74d97f0800000000000000
+      internalID: -604247835137380505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_13
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 646
+        width: 54
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b9ca27a885dc570800000000000000
+      internalID: 8488538224315898760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_14
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 653
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4de55e076ff1900800000000000000
+      internalID: 657515035364349170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_15
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 655
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cdf685c48784190800000000000000
+      internalID: -7977994470590260090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_16
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 646
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5921bb5f63da889d0800000000000000
+      internalID: -2771775119084023147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_17
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 646
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38e7963f62bda4b0800000000000000
+      internalID: -5427485785184540613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_18
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 642
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fda9438ca6488870800000000000000
+      internalID: 8685269588134964723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_19
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 646
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d652ffd2e192f10800000000000000
+      internalID: 2245359072123907425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_20
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 650
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920e47733a57a8db0800000000000000
+      internalID: -4788885909884575703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_21
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 645
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45c997c4baf258e0800000000000000
+      internalID: -1706025654470195891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_22
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 645
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71426a3a3de7adc0800000000000000
+      internalID: -3627670140480241286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_23
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 651
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcaa03dd36bc1630800000000000000
+      internalID: 3899191754045959350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_24
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 643
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3f0a22d3f1b5090800000000000000
+      internalID: -8044801961932819481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_25
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 650
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e9ab2c0543e2750800000000000000
+      internalID: 6282016051697458824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_26
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 641
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d2fb86d1da326f0800000000000000
+      internalID: -710533974371390054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_27
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 647
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d4d79049e70dcc0800000000000000
+      internalID: -3688308920536969956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_28
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 640
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73e51b27968f4920800000000000000
+      internalID: 2976745862536225662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_29
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 651
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812b7fb9fa5fbcc90800000000000000
+      internalID: -7148349848935747048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_30
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 643
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361fe71c4becf3f50800000000000000
+      internalID: 6863431632871682403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_31
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 646
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5e1b777da972f40800000000000000
+      internalID: 5703697703304816102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_32
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 618
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f492e50736865b0800000000000000
+      internalID: -5374936820999434465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_33
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 638
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4391beff7d5edfb30800000000000000
+      internalID: 4322863933219871028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_34
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 637
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1621f1942e1d48d0800000000000000
+      internalID: -2860597045894240739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_35
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 638
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8774524b64970d130800000000000000
+      internalID: 3589502247591298936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_36
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 637
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef6af62274ce1d30800000000000000
+      internalID: 4404173480174186469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_37
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 631
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ad639b939132bb0800000000000000
+      internalID: -4962094628720944583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_38
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 641
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab542716edbc3070800000000000000
+      internalID: 8087547826778954658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_39
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 635
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b245feef5434e3c20800000000000000
+      internalID: 3188059554133791787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_40
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 636
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b4add542e401da0800000000000000
+      internalID: -5976190787420271813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_41
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 639
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9986d212f5c0f2a90800000000000000
+      internalID: -7336631665245198183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_42
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 629
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c685e4b3e59607040800000000000000
+      internalID: 4643327069261813868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_43
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 636
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925d7504c47339150800000000000000
+      internalID: 5878102739285169449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_44
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 637
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b999dc5ad72a0fc0800000000000000
+      internalID: -3527963539277243983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_45
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 639
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4c3e91cef8045d0800000000000000
+      internalID: -3080303900912007997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_46
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 638
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba544ef5909745ab0800000000000000
+      internalID: -5020254603440798293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 577
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afcd7320242da000800000000000000
+      internalID: 48734891423944615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 273
+        width: 375
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46033590c542e7cf0800000000000000
+      internalID: -252724551374131100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_49
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 581
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd26e6fdaf4b7be0800000000000000
+      internalID: -1478500444070859326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_50
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 573
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda6a7bac4dc055d0800000000000000
+      internalID: -3075732816315913506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_51
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 547
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f21c65493d35af0800000000000000
+      internalID: -408750507096461502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_52
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 542
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f0b267880cf7280800000000000000
+      internalID: -9043297834406047944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_53
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 539
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c667c88b0a89ca970800000000000000
+      internalID: 8767550390641915500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_54
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 521
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9086bf33134ca8190800000000000000
+      internalID: -7959333675819374583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_55
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 507
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725094f39f5da66f0800000000000000
+      internalID: -690504326362626777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_56
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 510
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee216c04911612e0800000000000000
+      internalID: -2155516044089676055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_57
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 497
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b2851cf76df7e60800000000000000
+      internalID: 7962318510407297876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_58
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 491
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d80199c9d56d60800000000000000
+      internalID: 7882946182526849669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_59
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 492
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a217b120ae3c7670800000000000000
+      internalID: 8537767851068953256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_60
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 478
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650a51c20f8cfba30800000000000000
+      internalID: 4233323108608876630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_61
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 473
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751146e12ef1f0710800000000000000
+      internalID: 1661581843555946839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_62
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 459
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2609d680b5b34db30800000000000000
+      internalID: 4311136005469868130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_63
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 459
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9f88aeb4b0ed020800000000000000
+      internalID: 2368342874728757711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_64
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 453
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05af8921f53a4b90800000000000000
+      internalID: -7256928539653462774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_65
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 439
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29dbb32f7b7e8070800000000000000
+      internalID: 8110555764931418413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_66
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 447
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19384f58a1820f030800000000000000
+      internalID: 3526362602612753297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_67
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 421
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810e5d951ad8e1010800000000000000
+      internalID: 1161521478044606488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_68
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 429
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d3e59d674906dc0800000000000000
+      internalID: -3647752459996218041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_69
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 413
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b7621bdd14cd990800000000000000
+      internalID: -7359935270614566118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_70
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 413
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c19cceff2bf11bd0800000000000000
+      internalID: -2661069721242398270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_71
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 396
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3355cf8ea4cc1ec20800000000000000
+      internalID: 3234090629537223987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_72
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 403
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f81631965f80e180800000000000000
+      internalID: -9088106446067459855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_73
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 380
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a4b3064f1311cb0800000000000000
+      internalID: -4895076394318738792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_74
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 283
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9239b7000e56e000800000000000000
+      internalID: 64842598866039452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_75
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 288
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd28c46448b39c8b0800000000000000
+      internalID: -5131504861110828321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_76
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 287
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d301d709a170e50b0800000000000000
+      internalID: -5738141064548773827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_77
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 291
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb2e38e699fcf510800000000000000
+      internalID: 1584415595464371141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_78
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 263
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a131d3e74210a2e70800000000000000
+      internalID: 9091080054049149722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_79
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 259
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b92b066028c8770800000000000000
+      internalID: 8614403151156648849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_80
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 258
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07be5bdca12c63970800000000000000
+      internalID: 8734381947707845488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_81
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 263
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd7aba1b807b55d0800000000000000
+      internalID: -3072738577999036973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_82
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 255
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6444a7920be724760800000000000000
+      internalID: 7440648829444703302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_83
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 253
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe41ceead854c6aa0800000000000000
+      internalID: -6166477314949638929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-fog-5_84
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe6bc4500f868950800000000000000
+      internalID: 6451000747840204477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG-fog-5_0: 2622880599942371744
+      BG-fog-5_1: -8558400054983127886
+      BG-fog-5_10: 3321484647463075138
+      BG-fog-5_11: 4538368449993358509
+      BG-fog-5_12: -604247835137380505
+      BG-fog-5_13: 8488538224315898760
+      BG-fog-5_14: 657515035364349170
+      BG-fog-5_15: -7977994470590260090
+      BG-fog-5_16: -2771775119084023147
+      BG-fog-5_17: -5427485785184540613
+      BG-fog-5_18: 8685269588134964723
+      BG-fog-5_19: 2245359072123907425
+      BG-fog-5_2: 4636719214400574190
+      BG-fog-5_20: -4788885909884575703
+      BG-fog-5_21: -1706025654470195891
+      BG-fog-5_22: -3627670140480241286
+      BG-fog-5_23: 3899191754045959350
+      BG-fog-5_24: -8044801961932819481
+      BG-fog-5_25: 6282016051697458824
+      BG-fog-5_26: -710533974371390054
+      BG-fog-5_27: -3688308920536969956
+      BG-fog-5_28: 2976745862536225662
+      BG-fog-5_29: -7148349848935747048
+      BG-fog-5_3: -4197815698938587718
+      BG-fog-5_30: 6863431632871682403
+      BG-fog-5_31: 5703697703304816102
+      BG-fog-5_32: -5374936820999434465
+      BG-fog-5_33: 4322863933219871028
+      BG-fog-5_34: -2860597045894240739
+      BG-fog-5_35: 3589502247591298936
+      BG-fog-5_36: 4404173480174186469
+      BG-fog-5_37: -4962094628720944583
+      BG-fog-5_38: 8087547826778954658
+      BG-fog-5_39: 3188059554133791787
+      BG-fog-5_4: -8478572727913967876
+      BG-fog-5_40: -5976190787420271813
+      BG-fog-5_41: -7336631665245198183
+      BG-fog-5_42: 4643327069261813868
+      BG-fog-5_43: 5878102739285169449
+      BG-fog-5_44: -3527963539277243983
+      BG-fog-5_45: -3080303900912007997
+      BG-fog-5_46: -5020254603440798293
+      BG-fog-5_47: 48734891423944615
+      BG-fog-5_48: -252724551374131100
+      BG-fog-5_49: -1478500444070859326
+      BG-fog-5_5: -1416272069182411450
+      BG-fog-5_50: -3075732816315913506
+      BG-fog-5_51: -408750507096461502
+      BG-fog-5_52: -9043297834406047944
+      BG-fog-5_53: 8767550390641915500
+      BG-fog-5_54: -7959333675819374583
+      BG-fog-5_55: -690504326362626777
+      BG-fog-5_56: -2155516044089676055
+      BG-fog-5_57: 7962318510407297876
+      BG-fog-5_58: 7882946182526849669
+      BG-fog-5_59: 8537767851068953256
+      BG-fog-5_6: -11713094285704402
+      BG-fog-5_60: 4233323108608876630
+      BG-fog-5_61: 1661581843555946839
+      BG-fog-5_62: 4311136005469868130
+      BG-fog-5_63: 2368342874728757711
+      BG-fog-5_64: -7256928539653462774
+      BG-fog-5_65: 8110555764931418413
+      BG-fog-5_66: 3526362602612753297
+      BG-fog-5_67: 1161521478044606488
+      BG-fog-5_68: -3647752459996218041
+      BG-fog-5_69: -7359935270614566118
+      BG-fog-5_7: -5671984703437745015
+      BG-fog-5_70: -2661069721242398270
+      BG-fog-5_71: 3234090629537223987
+      BG-fog-5_72: -9088106446067459855
+      BG-fog-5_73: -4895076394318738792
+      BG-fog-5_74: 64842598866039452
+      BG-fog-5_75: -5131504861110828321
+      BG-fog-5_76: -5738141064548773827
+      BG-fog-5_77: 1584415595464371141
+      BG-fog-5_78: 9091080054049149722
+      BG-fog-5_79: 8614403151156648849
+      BG-fog-5_8: -7281641145935826939
+      BG-fog-5_80: 8734381947707845488
+      BG-fog-5_81: -3072738577999036973
+      BG-fog-5_82: 7440648829444703302
+      BG-fog-5_83: -6166477314949638929
+      BG-fog-5_84: 6451000747840204477
+      BG-fog-5_9: 5449100231286755531
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

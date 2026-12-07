@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 52cbf7681d882b04ba6e49ba24a4daa0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2369420618774650796
+    second: BG-cloudsday3_0
+  - first:
+      213: 1033214875534479898
+    second: BG-cloudsday3_1
+  - first:
+      213: 2712269895532144665
+    second: BG-cloudsday3_2
+  - first:
+      213: 8613508553389261515
+    second: BG-cloudsday3_3
+  - first:
+      213: 8807560132024444064
+    second: BG-cloudsday3_4
+  - first:
+      213: 7762925054329901433
+    second: BG-cloudsday3_5
+  - first:
+      213: 818044668729025308
+    second: BG-cloudsday3_6
+  - first:
+      213: 4641418705228417269
+    second: BG-cloudsday3_7
+  - first:
+      213: -3694931968721934084
+    second: BG-cloudsday3_8
+  - first:
+      213: 1342432115492124707
+    second: BG-cloudsday3_9
+  - first:
+      213: -7022595008953994848
+    second: BG-cloudsday3_10
+  - first:
+      213: 4575575732961173123
+    second: BG-cloudsday3_11
+  - first:
+      213: -3923220752749406829
+    second: BG-cloudsday3_12
+  - first:
+      213: -7910170864671913157
+    second: BG-cloudsday3_13
+  - first:
+      213: -4158275595839366801
+    second: BG-cloudsday3_14
+  - first:
+      213: -7903051645978534087
+    second: BG-cloudsday3_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BG-cloudsday3_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 504
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf9c81cf7fd1e020800000000000000
+      internalID: 2369420618774650796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 500
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12d1e08477b65e00800000000000000
+      internalID: 1033214875534479898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_2
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 388
+        width: 352
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918ed2a891be3a520800000000000000
+      internalID: 2712269895532144665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 497
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc24e8a9464598770800000000000000
+      internalID: 8613508553389261515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 340
+        width: 1590
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4a53f864dba3a70800000000000000
+      internalID: 8807560132024444064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_5
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 355
+        width: 1297
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971505905337bbb60800000000000000
+      internalID: 7762925054329901433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_6
+      rect:
+        serializedVersion: 2
+        x: 2939
+        y: 499
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13eef1ca474a5b00800000000000000
+      internalID: 818044668729025308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 493
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f84efa98b1a96040800000000000000
+      internalID: 4641418705228417269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_8
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 491
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8281773f6f8bcc0800000000000000
+      internalID: -3694931968721934084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_9
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 490
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328fbf285e641a210800000000000000
+      internalID: 1342432115492124707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 468
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1bdd1fb0bba8e90800000000000000
+      internalID: -7022595008953994848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_11
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 484
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e5c0ef2e5bf7f30800000000000000
+      internalID: 4575575732961173123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_12
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 482
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3955ee0f28bed89c0800000000000000
+      internalID: -3923220752749406829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 448
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b069a228d693290800000000000000
+      internalID: -7910170864671913157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 467
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6991d78066da46c0800000000000000
+      internalID: -4158275595839366801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BG-cloudsday3_15
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 461
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f12ef6668b25290800000000000000
+      internalID: -7903051645978534087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BG-cloudsday3_0: 2369420618774650796
+      BG-cloudsday3_1: 1033214875534479898
+      BG-cloudsday3_10: -7022595008953994848
+      BG-cloudsday3_11: 4575575732961173123
+      BG-cloudsday3_12: -3923220752749406829
+      BG-cloudsday3_13: -7910170864671913157
+      BG-cloudsday3_14: -4158275595839366801
+      BG-cloudsday3_15: -7903051645978534087
+      BG-cloudsday3_2: 2712269895532144665
+      BG-cloudsday3_3: 8613508553389261515
+      BG-cloudsday3_4: 8807560132024444064
+      BG-cloudsday3_5: 7762925054329901433
+      BG-cloudsday3_6: 818044668729025308
+      BG-cloudsday3_7: 4641418705228417269
+      BG-cloudsday3_8: -3694931968721934084
+      BG-cloudsday3_9: 1342432115492124707
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
