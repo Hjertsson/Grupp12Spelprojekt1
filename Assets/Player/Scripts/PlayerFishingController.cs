@@ -10,9 +10,16 @@ public class PlayerFishingController : MonoBehaviour
     bool fishing = false;
     bool minigameActive = false;
     bool caught = false;
+    float catchTime = 3;
     float minigameTimer;
     [SerializeField]
-    float catchTime = 3f;
+    float minWaitTime = 2f;
+    [SerializeField]
+    float maxWaitTime = 5f;
+    [SerializeField]
+    float minReactionTime = 0.8f;
+    [SerializeField]
+    float maxReactionTime = 2f;
     [SerializeField]
     Animator animator;
     [SerializeField]
@@ -53,7 +60,6 @@ public class PlayerFishingController : MonoBehaviour
                 animator.SetBool("isFishing",false);
                 animator.SetBool("isReeling",false);
                 instructions_text.text = "You were to slow! The fish escaped! Press space to try again";
-                catchTime = 3;
                 return;
             }
         }
@@ -61,10 +67,10 @@ public class PlayerFishingController : MonoBehaviour
         if (fishing)
         {
             catchTime-=Time.deltaTime;
-        }
-        if (catchTime <= 0 && !minigameActive)
-        {
-            StartMinigame();
+            if(catchTime <= 0 && !minigameActive)
+            {
+                StartMinigame();
+            }
         }
     }
 
@@ -74,7 +80,8 @@ public class PlayerFishingController : MonoBehaviour
         animator.SetTrigger("bite");
         animator.SetBool("isReeling",true);
         minigameActive = true;
-        minigameTimer = 2;
+        minigameTimer = Random.Range(minReactionTime,maxReactionTime);
+        Debug.Log(minigameTimer + "Timer");
         OnBite.Invoke();
     }
 
@@ -100,7 +107,6 @@ public class PlayerFishingController : MonoBehaviour
                 animator.SetBool("isFishing",false);
                 animator.SetBool("isReeling",false);
                 instructions_text.text = "You reeled it in too early, try again!";
-                catchTime = 3;
                 return;
             }
             if (minigameActive && minigameTimer > 0)
@@ -115,6 +121,8 @@ public class PlayerFishingController : MonoBehaviour
             }
             if (!fishing)
             {
+                catchTime = Random.Range(minWaitTime,maxWaitTime);
+                Debug.Log(catchTime + "CatchTime");
                 fishing = true;
                 animator.SetBool("isFishing",true);
                 instructions_text.text = "Press SPACEBAR when a fish bites";
