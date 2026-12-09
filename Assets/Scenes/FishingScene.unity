@@ -593,6 +593,56 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &959816140
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 959816142}
+  - component: {fileID: 959816141}
+  m_Layer: 0
+  m_Name: BackgroundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &959816141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959816140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb749e8520067af41bcecf4f0a646219, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackgroundManager
+  fishingBackgrounds:
+  - {fileID: 7643905082153283062, guid: 531b6338fa380ff42bbf7c8805001940, type: 3}
+  - {fileID: 1736855939551958296, guid: 132fadca0f7517e438c0ad06ba73f049, type: 3}
+  - {fileID: 6596328836907014793, guid: 04fa8029cff8f1c4c866c7f0394a6329, type: 3}
+  - {fileID: 3822633292667410874, guid: 5d952b106591b4a49b17fa943d5328e9, type: 3}
+  - {fileID: 1374851409404676222, guid: 2a87e2b4ba9f9f74da7253045492c8f4, type: 3}
+--- !u!4 &959816142
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959816140}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.07857, y: -0.8396, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &965509194
 GameObject:
   m_ObjectHideFlags: 0
@@ -7380,6 +7430,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ---Background---
       objectReference: {fileID: 0}
+    - target: {fileID: 8351221416974425394, guid: 1ad1bd06ad377024291756a896cd3c0a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7415,7 +7469,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4734948762644544761, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5399498071160216110, guid: 9c8658e3537bc1d46a2a3383b7a0efee, type: 3}
       propertyPath: m_SizeDelta.x
@@ -7536,3 +7590,4 @@ SceneRoots:
   - {fileID: 415231082}
   - {fileID: 7228540827156212029}
   - {fileID: 1547764174}
+  - {fileID: 959816142}
