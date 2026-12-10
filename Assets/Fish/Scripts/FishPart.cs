@@ -12,6 +12,14 @@ public class FishPart : MonoBehaviour
     float dodgeChance;
     [SerializeField]
     bool isCritical; //is part required for the fish to stay living
+    [SerializeField]
+    GameObject[] hideWhenDestroyed;
+    [SerializeField]
+    GameObject[] showWhenDestroyed;
+    [SerializeField]
+    GameObject[] hideWhenDamaged;
+    [SerializeField] 
+    GameObject[] showWhenDamaged;
 
     FishController controller;
     PlayerCombatController player;
@@ -43,6 +51,20 @@ public class FishPart : MonoBehaviour
         player.AttackIndicator(damage);
         Health -= damage;
         text.text = partName + "\n" + Health + "/" + maxHealth;
+
+        if(Health > 0 && Health <= maxHealth / 2)
+        {
+            foreach(GameObject obj in hideWhenDamaged)
+            {
+                obj.SetActive(false);
+            }
+            foreach(GameObject obj in showWhenDamaged)
+            {
+                obj.SetActive(true);
+            }
+        }
+
+
         if (Health <= 0)
         {
             if (isCritical)
@@ -50,8 +72,16 @@ public class FishPart : MonoBehaviour
                 damage = 999;
                 Debug.Log("Critical part destroyed");
             }
-            //for when the parts are actually separate parts on the fish.
-            // Destroy(this.part);
+
+               foreach(GameObject part in hideWhenDestroyed)
+            {
+                part.SetActive(false);
+            }
+            foreach(GameObject part in showWhenDestroyed)
+            {
+                part.SetActive(true);
+            }
+
             Destroy(gameObject);
             player.PartSelect(null);
         }
