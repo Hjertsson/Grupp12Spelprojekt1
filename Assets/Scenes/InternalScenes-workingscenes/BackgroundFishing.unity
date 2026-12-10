@@ -430,6 +430,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BGDay5
       objectReference: {fileID: 0}
+    - target: {fileID: 1374851409404676222, guid: 2a87e2b4ba9f9f74da7253045492c8f4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -550,7 +554,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6596328836907014793, guid: 04fa8029cff8f1c4c866c7f0394a6329, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
