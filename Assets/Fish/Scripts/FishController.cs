@@ -32,12 +32,20 @@ public class FishController : MonoBehaviour
         UpdateHealthText();
         if (Health <= 0)
         {
-            player.FishKilled(this);
-            Destroy(gameObject);
+            StartCoroutine(Death());
             Debug.Log("FISH DESTROYED");
             return;
         }
         StartCoroutine(Attack());
+    }
+
+    IEnumerator Death()
+    {
+        yield return new WaitForSeconds(1.5f);
+        player.FishKilled(this);
+        Debug.Log("FISH DEAD");
+        Destroy(gameObject);
+        
     }
 
     public IEnumerator Attack()
