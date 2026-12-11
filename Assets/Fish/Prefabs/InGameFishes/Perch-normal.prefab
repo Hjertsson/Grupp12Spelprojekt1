@@ -1274,6 +1274,7 @@ MonoBehaviour:
   isCritical: 0
   hideWhenDestroyed:
   - {fileID: 6944467381649858348}
+  - {fileID: 5928734644766562817}
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []
