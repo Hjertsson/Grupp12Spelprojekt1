@@ -1274,6 +1274,7 @@ MonoBehaviour:
   isCritical: 0
   hideWhenDestroyed:
   - {fileID: 6944467381649858348}
+  - {fileID: 5928734644766562817}
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []
@@ -1914,7 +1915,7 @@ MonoBehaviour:
   - {fileID: 3745742808611600418}
   - {fileID: 7821255350852044601}
   startDay: 2
-  chancePerDay: 0.2
+  chancePerDay: 1
 --- !u!114 &3707626143252034523
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1932,7 +1933,7 @@ MonoBehaviour:
   disableWhenMutated:
   - {fileID: 6944467381649858348}
   startDay: 2
-  chancePerDay: 0.2
+  chancePerDay: 1
 --- !u!1001 &991317752958402164
 PrefabInstance:
   m_ObjectHideFlags: 0

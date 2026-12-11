@@ -7,7 +7,7 @@ public class PlayerStatManager : ScriptableObject
     public static int MaxHealth = 10;
     public static int Health = MaxHealth;
     public static int QuotaGoal = 2;
-    public static int CurrentDay = 1;
+    public static int CurrentDay = 2;
     public static int DayCount = 5;
 
     public static bool CatchFish()
