@@ -930,7 +930,7 @@ MonoBehaviour:
   - {fileID: 8595016163778156743}
   - {fileID: 1122612499216803845}
   startDay: 2
-  chancePerDay: 1
+  chancePerDay: 0.2
 --- !u!114 &2517736716077315967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -949,7 +949,7 @@ MonoBehaviour:
   disableWhenMutated:
   - {fileID: 1150135674350262929}
   startDay: 2
-  chancePerDay: 1
+  chancePerDay: 0.2
 --- !u!1 &5351869384554625190
 GameObject:
   m_ObjectHideFlags: 0
