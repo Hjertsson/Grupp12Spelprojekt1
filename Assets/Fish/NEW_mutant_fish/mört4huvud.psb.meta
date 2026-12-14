@@ -1,0 +1,752 @@
+fileFormatVersion: 2
+guid: f97805d2c34c0e6448401446ccf28664
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 952ab4a188d6a934ba18e81d8f1316a7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: Lager 10
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 307
+      height: 265
+    spriteID: 7915faec1d4100c44904200dff09922b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 267, y: 1631}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: inspo
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: deaea8642491601488fd4b7514fb94d0
+    layerID: 35
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Layer 11
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: f5ee751d62bdfe3498d8223f2da578f9
+    layerID: 14
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Layer 10
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b9aea5a039f636842a4541a89e60f736
+    layerID: 13
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Layer 9
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 889efaa54bb31b643b58616987b7c919
+    layerID: 12
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Layer 8
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0751378afa416ba49b6952c6d4a3a489
+    layerID: 11
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Layer 7
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 902606b999e69224d8e1fca2f8b5eb0a
+    layerID: 10
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Layer 6
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c4a6d7697324b7a49b1ed77928df8ca6
+    layerID: 9
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Layer 4
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 41c34b7d821531146bce6e3206a6596d
+    layerID: 6
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Layer 14
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0da16a4b4e3149641937db170f31ed57
+    layerID: 20
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Layer 12
+    spriteName: 
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 49a85213cf6a4264f823240bf4b8eb28
+    layerID: 15
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: "g\xE4dda"
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 4ef958660503a4044959963c1fc1a89c
+    layerID: 65
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: svans
+    spriteName: 
+    isGroup: 1
+    parentIndex: 10
+    spriteID: bc7d2e14bd227f44eb1d9d8c76ef0b8a
+    layerID: 76
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: svans
+    spriteName: 
+    isGroup: 0
+    parentIndex: 11
+    spriteID: 815161a2973f8eb489b949cf84d23362
+    layerID: 106
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: "g\xE4dda klar"
+    spriteName: 
+    isGroup: 0
+    parentIndex: 11
+    spriteID: 7d82fed9307896a479a7fb07e81d6a53
+    layerID: 105
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: teef
+    spriteName: 
+    isGroup: 1
+    parentIndex: 10
+    spriteID: 625a28eb4f460344c85133f8d0b3b679
+    layerID: 68
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: huvud
+    spriteName: 
+    isGroup: 0
+    parentIndex: 14
+    spriteID: 9eb2deb7033cb1341943c01abbff595b
+    layerID: 131
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: huvud
+    spriteName: 
+    isGroup: 0
+    parentIndex: 14
+    spriteID: 4c1590f3c7a35614499602174b718967
+    layerID: 101
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Lager 7
+    spriteName: 
+    isGroup: 0
+    parentIndex: 14
+    spriteID: 277a9052fd91c64448552cf216eb89a0
+    layerID: 129
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Lager 8
+    spriteName: 
+    isGroup: 0
+    parentIndex: 14
+    spriteID: 567a96ce26ab2484d84ec6c0237efd93
+    layerID: 130
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: "t\xE4nder"
+    spriteName: 
+    isGroup: 0
+    parentIndex: 14
+    spriteID: 60396622628f2f34898167d0060e092d
+    layerID: 73
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: "g\xE4ddamutant"
+    spriteName: 
+    isGroup: 0
+    parentIndex: 14
+    spriteID: db1148e4400f240439b0252071d40e10
+    layerID: 67
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: "g\xE4dda klar"
+    spriteName: 
+    isGroup: 0
+    parentIndex: 10
+    spriteID: 0d1a19830b9c62443a759ed2ad1a5c31
+    layerID: 19
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: abborre
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 4b4f33b5f7d305f4dacbb0f4b696414b
+    layerID: 41
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: spikes
+    spriteName: 
+    isGroup: 1
+    parentIndex: 22
+    spriteID: f6a0acf6913ab8a4bb458ab876df4a30
+    layerID: 95
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Lager 2
+    spriteName: 
+    isGroup: 0
+    parentIndex: 23
+    spriteID: 19ef2b8fed981764997df6cb8b923b62
+    layerID: 97
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: stor mun
+    spriteName: 
+    isGroup: 1
+    parentIndex: 22
+    spriteID: d2b19d2bd3c98f0458cdf4e7997fae13
+    layerID: 78
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: bas
+    spriteName: 
+    isGroup: 0
+    parentIndex: 25
+    spriteID: a9a3954d1f9c64047be65f9cd4105023
+    layerID: 81
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: framchomp
+    spriteName: 
+    isGroup: 0
+    parentIndex: 25
+    spriteID: bbf6a2ab5b7d20245bec439d967e8945
+    layerID: 82
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: bakchomp
+    spriteName: 
+    isGroup: 0
+    parentIndex: 25
+    spriteID: a57e35532a31fc446adc19dd94397d5b
+    layerID: 80
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: huvud
+    spriteName: 
+    isGroup: 0
+    parentIndex: 25
+    spriteID: 68504052069f5a74a976e8b2e1ea6e58
+    layerID: 86
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Lager 4
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: b078e92d06f84bf48bc4c6aa47a2a688
+    layerID: 119
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: textur
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: ee6a27c66cd768b4194e03c27f224a85
+    layerID: 116
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: abborrehuvudskadad
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: a54f885e8a3ee0d468599b3c8ad08591
+    layerID: 115
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: abborrehuvud
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: 06e7e3d1c16b5ad47b5757995ef7dc04
+    layerID: 94
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Lager 6
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: ef91464bd63e9b940947dc8e77acedc7
+    layerID: 128
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Ainside
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: e60c65e6df2bba144b078b831d007351
+    layerID: 91
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: abborrefenaskadad
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: 9860cc2533a0e3742a3a2de410caba27
+    layerID: 112
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: abborre klar
+    spriteName: 
+    isGroup: 0
+    parentIndex: 22
+    spriteID: 8a5e52165cb8b3743a6034b65aea09e9
+    layerID: 16
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: fisk3
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: fe0e31d1ecf7622478e8636286744400
+    layerID: 37
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: poison
+    spriteName: 
+    isGroup: 1
+    parentIndex: 38
+    spriteID: 22132fd5f1370c046a687f1a3509f9c0
+    layerID: 57
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: poison
+    spriteName: 
+    isGroup: 0
+    parentIndex: 39
+    spriteID: 7f7dab07ea4713644bf59694113eca46
+    layerID: 59
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: headcrab
+    spriteName: 
+    isGroup: 1
+    parentIndex: 38
+    spriteID: 0fead5c9b41d8f142b570a5c830050c5
+    layerID: 48
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: headcrabA
+    spriteName: 
+    isGroup: 0
+    parentIndex: 41
+    spriteID: 5806424a92b5ba44fb25b28443ab8c92
+    layerID: 50
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: headcrabB
+    spriteName: 
+    isGroup: 0
+    parentIndex: 41
+    spriteID: 12097514d73afb244bdfc4a06a17cb78
+    layerID: 44
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 1
+    spriteName: 
+    isGroup: 0
+    parentIndex: 41
+    spriteID: c24cdaf263a9ebf45936307f4d9e7575
+    layerID: 51
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: fenaav
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 873b54a0c4dbd964d92ce214bbf44a32
+    layerID: 126
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 10
+    spriteName: Lager 10
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 7915faec1d4100c44904200dff09922b
+    layerID: 138
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Layer 15
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: dba15af58ecb40c408f94c4648a17b3a
+    layerID: 137
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: topfin
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 92075d328a998084b9211698aea723e8
+    layerID: 133
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: huvud
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 48f1bee2642b35643a488d4f0db6c8f4
+    layerID: 121
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: huvudskadad
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 5f08d5a93218f574894d260b62877960
+    layerID: 122
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: fenaskadad
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 44575dcaff55dca48a153f266496259d
+    layerID: 120
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 9
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: 4a08b72509050bd4795704f6fcd16b20
+    layerID: 134
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: fisk3 klar
+    spriteName: 
+    isGroup: 0
+    parentIndex: 38
+    spriteID: a901228d85e41bb47bf283774bdfd970
+    layerID: 21
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Background
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 0e92611621d7baf4fb84a828472a2b0c
+    layerID: 1
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 639328425719635725
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []
