@@ -1403,7 +1403,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!199 &1507828622
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -7145,7 +7145,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4139476459118142942, guid: 059c6c3695a6ed94ba0d3f28b0383e39, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.55
+      value: 4.25
       objectReference: {fileID: 0}
     - target: {fileID: 4139476459118142942, guid: 059c6c3695a6ed94ba0d3f28b0383e39, type: 3}
       propertyPath: m_LocalPosition.y
