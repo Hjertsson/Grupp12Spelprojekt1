@@ -52,6 +52,8 @@ public class PlayerFishingController : MonoBehaviour
     
     void Start()
     {
+        bottle.SetActive(false);
+        messagePanel.SetActive(false);
         instructions_text.text = "Press SPACEBAR to start fishing";
     }
 
@@ -105,17 +107,12 @@ public class PlayerFishingController : MonoBehaviour
 
     IEnumerator ShowBottle()
     {
-        animator.SetBool("isFishing", false);
-        animator.SetBool("isReeling", false);
+        instructions_text.text = "You caught something!";
+        yield return new WaitForSeconds(1f);
+
         bottle.SetActive(true);
         instructions_text.text = "You found a message in a bottle!";
-
-        yield return new WaitForSeconds(3f);
-
-        bottle.SetActive(false);
-
-        caught = false;
-        fishing = false;
+        yield return new WaitForSeconds(1.7f);
 
         int index = PlayerStatManager.CurrentDay - 1;
         index = Mathf.Clamp(index, 0, message.Length - 1);
@@ -129,6 +126,8 @@ public class PlayerFishingController : MonoBehaviour
     {
         messagePanel.SetActive(false);
         bottle.SetActive(false);
+        animator.SetBool("isFishing", false);
+        animator.SetBool("isReeling", false);
         caught = false;
         fishing = false;
         instructions_text.text = "Press SPACEBAR to start fishing";
@@ -159,11 +158,10 @@ public class PlayerFishingController : MonoBehaviour
                 {
                     float bottleChance = (PlayerStatManager.FishesCaught + 1f) / PlayerStatManager.QuotaGoal;
 
-                    bottleChance = 1f;
-
                     if(Random.value < bottleChance)
                     {
                         PlayerStatManager.BottleCaught = true;
+                        animator.SetTrigger("caught");
                         StartCoroutine(ShowBottle());
                         return;
                     }
