@@ -1,0 +1,630 @@
+fileFormatVersion: 2
+guid: 4ce87e63c65132e41a7a81487ef5eef1
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 9277842cacbb7ab4ea246668a60c9266
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: Bildruta 9
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1885
+      width: 1386
+      height: 1526
+    spriteID: 22268aeb90df25d4a8b0d0d454aeae78
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1885}
+    spritePosition: {x: 363, y: 274}
+  - name: Bildruta 8
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 3419
+      width: 1487
+      height: 1366
+    spriteID: 40faf333ff53586459d266a76a65546f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 3419}
+    spritePosition: {x: 315, y: 345}
+  - name: Bildruta 7
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 7549
+      width: 1432
+      height: 510
+    spriteID: 59d0662a36089bd41baf99ea7fd2ecfb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 7549}
+    spritePosition: {x: 309, y: 489}
+  - name: Bildruta 6
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 3009
+      y: 1292
+      width: 999
+      height: 372
+    spriteID: 9316e2bbbf91c624e837aee9163bc124
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 3009, y: 1292}
+    spritePosition: {x: 656, y: 253}
+  - name: Bildruta 5
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 1851
+      height: 1873
+    spriteID: 4f5db04807656854ba53d7b082b79293
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 30, y: 105}
+  - name: Bildruta 4
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 5984
+      width: 994
+      height: 1557
+    spriteID: 851fb366106026f478a5d102b8206754
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 5984}
+    spritePosition: {x: 424, y: 256}
+  - name: Bildruta 3
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1863
+      y: 1292
+      width: 1138
+      height: 1233
+    spriteID: c4ca64c5b81058846a7b7a0fa15bd039
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1863, y: 1292}
+    spritePosition: {x: 310, y: 693}
+  - name: Bildruta 2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1863
+      y: 2533
+      width: 1498
+      height: 437
+    spriteID: 097c4c8a2667f9d44b7ffb07b354ecb4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1863, y: 2533}
+    spritePosition: {x: 130, y: 879}
+  - name: Bildruta 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4793
+      width: 1567
+      height: 1183
+    spriteID: 66edbeb5492b2434894d8e8005774d0d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4793}
+    spritePosition: {x: 221, y: 540}
+  - name: Bildruta 0
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1863
+      y: 4
+      width: 1195
+      height: 1280
+    spriteID: 5a069246f98043949be971dba5fbe389
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1863, y: 4}
+    spritePosition: {x: 345, y: 360}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Bildruta 9
+    spriteName: Bildruta 9
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 22268aeb90df25d4a8b0d0d454aeae78
+    layerID: 80
+    mosaicPosition: {x: 4, y: 1885}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 8
+    spriteName: Bildruta 8
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 40faf333ff53586459d266a76a65546f
+    layerID: 79
+    mosaicPosition: {x: 4, y: 3419}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 7
+    spriteName: Bildruta 7
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 59d0662a36089bd41baf99ea7fd2ecfb
+    layerID: 78
+    mosaicPosition: {x: 4, y: 7549}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 6
+    spriteName: Bildruta 6
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 9316e2bbbf91c624e837aee9163bc124
+    layerID: 77
+    mosaicPosition: {x: 3009, y: 1292}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 5
+    spriteName: Bildruta 5
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 4f5db04807656854ba53d7b082b79293
+    layerID: 76
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 4
+    spriteName: Bildruta 4
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 851fb366106026f478a5d102b8206754
+    layerID: 75
+    mosaicPosition: {x: 4, y: 5984}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 3
+    spriteName: Bildruta 3
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c4ca64c5b81058846a7b7a0fa15bd039
+    layerID: 74
+    mosaicPosition: {x: 1863, y: 1292}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 2
+    spriteName: Bildruta 2
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 097c4c8a2667f9d44b7ffb07b354ecb4
+    layerID: 73
+    mosaicPosition: {x: 1863, y: 2533}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 1
+    spriteName: Bildruta 1
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 66edbeb5492b2434894d8e8005774d0d
+    layerID: 72
+    mosaicPosition: {x: 4, y: 4793}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bildruta 0
+    spriteName: Bildruta 0
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5a069246f98043949be971dba5fbe389
+    layerID: 71
+    mosaicPosition: {x: 1863, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: glas skugga
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f32ac91b3bbfec44e8b529520380389e
+    layerID: 50
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: "glas\xF6ver"
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 2899dd0c3b87a514b8715cfd3c7934d6
+    layerID: 44
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 5
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 346caa546571dc046bd7073733a0961f
+    layerID: 6
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: kork
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 135f332d39d536c47894ebcf10ae064e
+    layerID: 36
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 7
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c14e9dc2fb5a84446849e1b24dea0731
+    layerID: 37
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: papper
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: bbc505cdeed80c54b969236ac076af2a
+    layerID: 35
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: flaska
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 4605d93dde3dc9443bad4d986b86f379
+    layerID: 28
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 6
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 818f9c818702cb34ea031f90fcffba0c
+    layerID: 27
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 4
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 99d5d87efa58a3c48af19c2cbb77c95c
+    layerID: 5
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 3
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f78fdeadf66173d41b29e2e25440c0f0
+    layerID: 4
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 2
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 35e5ba0e9ee2d3d40ab382eeced9df12
+    layerID: 3
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Lager 1
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 381dc7bf9f3bed948b89d15a8cf4fefd
+    layerID: 2
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: Bakgrund
+    spriteName: 
+    isGroup: 0
+    parentIndex: -1
+    spriteID: b7bcde70442693a488f3836d7fd85c00
+    layerID: 1
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 639328586602440692
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []
