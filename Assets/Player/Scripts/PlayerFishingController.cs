@@ -11,6 +11,8 @@ public class PlayerFishingController : MonoBehaviour
     bool minigameActive = false;
     bool caught = false;
     float catchTime = 3;
+    [SerializeField]
+    GameObject bottle;
     float minigameTimer;
     [SerializeField]
     float minWaitTime = 2f;
@@ -34,6 +36,13 @@ public class PlayerFishingController : MonoBehaviour
     //för visuella effekter & scene transitions
     public UnityEvent OnSceneChange;
     public UnityEvent OnBite;
+    [SerializeField]
+    GameObject messagePanel;
+    [SerializeField]
+    TMP_Text messageText;
+    [SerializeField, TextArea(3, 10)]
+    string[] message;
+
     public void PauseGame()
     {
         paused = !paused;
@@ -43,6 +52,8 @@ public class PlayerFishingController : MonoBehaviour
     
     void Start()
     {
+        bottle.SetActive(false);
+        messagePanel.SetActive(false);
         instructions_text.text = "Press SPACEBAR to start fishing";
     }
 
@@ -94,6 +105,34 @@ public class PlayerFishingController : MonoBehaviour
         SceneManager.LoadScene("CombatScene");
     }
 
+    IEnumerator ShowBottle()
+    {
+        instructions_text.text = "You caught something!";
+        yield return new WaitForSeconds(1f);
+
+        bottle.SetActive(true);
+        instructions_text.text = "You found a message in a bottle!";
+        yield return new WaitForSeconds(1.7f);
+
+        int index = PlayerStatManager.CurrentDay - 1;
+        index = Mathf.Clamp(index, 0, message.Length - 1);
+        messageText.text = message[index];
+        messagePanel.SetActive(true);
+
+
+    }
+
+    public void CloseMessage()
+    {
+        messagePanel.SetActive(false);
+        bottle.SetActive(false);
+        animator.SetBool("isFishing", false);
+        animator.SetBool("isReeling", false);
+        caught = false;
+        fishing = false;
+        instructions_text.text = "Press SPACEBAR to start fishing";
+    }
+
     public void Attack(InputAction.CallbackContext context)
     {
         if (context.performed)
@@ -114,6 +153,19 @@ public class PlayerFishingController : MonoBehaviour
                 caught = true;
                 minigameActive = false;
                 minigameTimer = 0;
+
+                if (!PlayerStatManager.BottleCaught)
+                {
+                    float bottleChance = (PlayerStatManager.FishesCaught + 1f) / PlayerStatManager.QuotaGoal;
+
+                    if(Random.value < bottleChance)
+                    {
+                        PlayerStatManager.BottleCaught = true;
+                        animator.SetTrigger("caught");
+                        StartCoroutine(ShowBottle());
+                        return;
+                    }
+                }
                 instructions_text.text = "You caught a fish!";
                 animator.SetTrigger("caught");
                 StartCoroutine(changeScene());
