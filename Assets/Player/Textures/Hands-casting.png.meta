@@ -1,0 +1,360 @@
+fileFormatVersion: 2
+guid: 656a3fa73d82c4041a2b795d9c51b20c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6831211587509638062
+    second: Hands-casting_0
+  - first:
+      213: 853939100092900122
+    second: Hands-casting_1
+  - first:
+      213: 3923034557732765015
+    second: Hands-casting_2
+  - first:
+      213: -4708473275117103815
+    second: Hands-casting_3
+  - first:
+      213: -4639458242644626648
+    second: Hands-casting_4
+  - first:
+      213: 2058988565381334443
+    second: Hands-casting_5
+  - first:
+      213: 3958097169742532020
+    second: Hands-casting_6
+  - first:
+      213: 3641157494196672695
+    second: Hands-casting_7
+  - first:
+      213: 2773738913337577881
+    second: Hands-casting_8
+  - first:
+      213: -1144204192686031323
+    second: Hands-casting_9
+  - first:
+      213: -5399432796669585551
+    second: Hands-casting_10
+  - first:
+      213: 3179324099486991504
+    second: Hands-casting_11
+  - first:
+      213: -5415147274577072929
+    second: Hands-casting_12
+  - first:
+      213: 5546806687937532731
+    second: Hands-casting_13
+  - first:
+      213: -4420012734272807779
+    second: Hands-casting_14
+  - first:
+      213: -8626475250635401345
+    second: Hands-casting_15
+  - first:
+      213: 5347330019656206255
+    second: Hands-casting_16
+  - first:
+      213: -1845099591659760508
+    second: Hands-casting_17
+  - first:
+      213: -7164953476405949268
+    second: Hands-casting_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hands-casting_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1400
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ca4f42149a231a0800000000000000
+      internalID: -6831211587509638062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_1
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 1400
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13aad0561dc9db00800000000000000
+      internalID: 853939100092900122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_2
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 1400
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d3e37252b617630800000000000000
+      internalID: 3923034557732765015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_3
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 1400
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935993ab08428aeb0800000000000000
+      internalID: -4708473275117103815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823b8e82f455d9fb0800000000000000
+      internalID: -4639458242644626648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_5
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 0
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba54524f03ff29c10800000000000000
+      internalID: 2058988565381334443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_6
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 0
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd8bfca76cfde630800000000000000
+      internalID: 3958097169742532020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands-casting_7
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 0
+        width: 1550
+        height: 1400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b818d4037df78230800000000000000
+      internalID: 3641157494196672695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d6c16a4c897592648a8e653222458b85
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":1550.0,"y":1400.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Hands-casting_0: -6831211587509638062
+      Hands-casting_1: 853939100092900122
+      Hands-casting_2: 3923034557732765015
+      Hands-casting_3: -4708473275117103815
+      Hands-casting_4: -4639458242644626648
+      Hands-casting_5: 2058988565381334443
+      Hands-casting_6: 3958097169742532020
+      Hands-casting_7: 3641157494196672695
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

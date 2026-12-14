@@ -1,0 +1,401 @@
+fileFormatVersion: 2
+guid: d46bee7fa08acfa48a9136bf4c819e3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2855844250829073079
+    second: FXfishing-water_0
+  - first:
+      213: 502647977621369050
+    second: FXfishing-water_1
+  - first:
+      213: -6518631987847422654
+    second: FXfishing-water_2
+  - first:
+      213: 371709343059750734
+    second: FXfishing-water_3
+  - first:
+      213: -1168616446792650165
+    second: FXfishing-water_4
+  - first:
+      213: 144698208516458411
+    second: FXfishing-water_5
+  - first:
+      213: -5108824059576615629
+    second: FXfishing-water_6
+  - first:
+      213: -8211814862668827584
+    second: FXfishing-water_7
+  - first:
+      213: 1997390000542392068
+    second: FXfishing-water_8
+  - first:
+      213: -5051509404301321411
+    second: FXfishing-water_9
+  - first:
+      213: -3562702679410880731
+    second: FXfishing-water_10
+  - first:
+      213: 2723468438022422562
+    second: FXfishing-water_11
+  - first:
+      213: 8249509662797551488
+    second: FXfishing-water_12
+  - first:
+      213: 7446060010161363302
+    second: FXfishing-water_13
+  - first:
+      213: 8417156294188723953
+    second: FXfishing-water_14
+  - first:
+      213: 6714634610005375366
+    second: FXfishing-water_15
+  - first:
+      213: 1327687498120750373
+    second: FXfishing-water_16
+  - first:
+      213: -3228048110269047242
+    second: FXfishing-water_17
+  - first:
+      213: 4252131689973102890
+    second: FXfishing-water_18
+  - first:
+      213: 127014259966634580
+    second: FXfishing-water_19
+  - first:
+      213: 6823365994706322257
+    second: FXfishing-water_20
+  - first:
+      213: -5428265124463513757
+    second: FXfishing-water_21
+  - first:
+      213: -5330735655705377800
+    second: FXfishing-water_22
+  - first:
+      213: 5524198138628807527
+    second: FXfishing-water_23
+  - first:
+      213: 5566072802183684483
+    second: FXfishing-water_24
+  - first:
+      213: 6974270689326640390
+    second: FXfishing-water_25
+  - first:
+      213: 9140148299009155504
+    second: FXfishing-water_26
+  - first:
+      213: 1636470985149582669
+    second: FXfishing-water_27
+  - first:
+      213: 6435294021812391929
+    second: FXfishing-water_28
+  - first:
+      213: -929751363870816415
+    second: FXfishing-water_29
+  - first:
+      213: 7859327086931734580
+    second: FXfishing-water_30
+  - first:
+      213: -7114408881041360356
+    second: FXfishing-water_31
+  - first:
+      213: -3944916462202230777
+    second: FXfishing-water_32
+  - first:
+      213: -7085799476038863160
+    second: FXfishing-water_33
+  - first:
+      213: 2329143661836802106
+    second: FXfishing-water_34
+  - first:
+      213: -1792397610974276512
+    second: FXfishing-water_35
+  - first:
+      213: 7943917435833777706
+    second: FXfishing-water_36
+  - first:
+      213: -4350802699134068164
+    second: FXfishing-water_37
+  - first:
+      213: -7092480011594334928
+    second: FXfishing-water_38
+  - first:
+      213: 8462905765740352264
+    second: FXfishing-water_39
+  - first:
+      213: -2787065915133092570
+    second: FXfishing-water_40
+  - first:
+      213: 1453060644123841645
+    second: FXfishing-water_41
+  - first:
+      213: 7936205965012731382
+    second: FXfishing-water_42
+  - first:
+      213: 1117305240308597085
+    second: FXfishing-water_43
+  - first:
+      213: 2248136249993839707
+    second: FXfishing-water_44
+  - first:
+      213: 5720126224914029935
+    second: FXfishing-water_45
+  - first:
+      213: 6609329902409009378
+    second: FXfishing-water_46
+  - first:
+      213: 103009695418119631
+    second: FXfishing-water_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FXfishing-water_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 500
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba2288173ff1a720800000000000000
+      internalID: 2855844250829073079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FXfishing-water_1
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 200
+        width: 500
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0b0392ca3c9f600800000000000000
+      internalID: 502647977621369050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FXfishing-water_2
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 200
+        width: 500
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d1bd68eba2985a0800000000000000
+      internalID: -6518631987847422654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FXfishing-water_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 500
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f25c89da3982500800000000000000
+      internalID: 371709343059750734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FXfishing-water_4
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 500
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42be32888d38cfe0800000000000000
+      internalID: -1168616446792650165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FXfishing-water_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 500
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba742460142120200800000000000000
+      internalID: 144698208516458411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b7b2a298d5360f645aeef59e092c3e59
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":500.0,"y":200.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FXfishing-water_0: 2855844250829073079
+      FXfishing-water_1: 502647977621369050
+      FXfishing-water_2: -6518631987847422654
+      FXfishing-water_3: 371709343059750734
+      FXfishing-water_4: -1168616446792650165
+      FXfishing-water_5: 144698208516458411
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
