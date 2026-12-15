@@ -14,7 +14,7 @@ public class DamageIndicator2 : MonoBehaviour
         text = GetComponent<TextMeshProUGUI>();
     }
 
-    public void Setup(int damage, bool missed, bool player = false)
+    public void Setup(int damage, bool missed, bool player = false, string missText = "Attack Failed")
     {
         if (player)
         {
@@ -24,7 +24,7 @@ public class DamageIndicator2 : MonoBehaviour
         }
         if (missed)
         {
-            text.text = "Attack failed";
+            text.text = missText;
         }
         else
         {

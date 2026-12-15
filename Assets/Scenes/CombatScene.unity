@@ -1498,6 +1498,7 @@ MonoBehaviour:
   attackMenu: {fileID: 1365379211}
   HealthBar: {fileID: 467902985}
   damageIndicatorPrefab: {fileID: 8216721877673767073, guid: 236960c3b7a1b4c4896b76391a293739, type: 3}
+  escapeChance: 0.5
   selectedPart: {fileID: 0}
   canAttack: 1
 --- !u!212 &522770058
@@ -1980,6 +1981,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 522770057}
+        m_TargetAssemblyTypeName: PlayerCombatController, Assembly-CSharp
+        m_MethodName: Escape
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
