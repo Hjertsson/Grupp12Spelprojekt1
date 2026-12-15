@@ -42,6 +42,8 @@ public class PlayerFishingController : MonoBehaviour
     TMP_Text messageText;
     [SerializeField, TextArea(3, 10)]
     string[] message;
+    [HideInInspector]
+    public bool cutscenePlaying = false;
 
     public void PauseGame()
     {
@@ -133,8 +135,15 @@ public class PlayerFishingController : MonoBehaviour
         instructions_text.text = "Press SPACEBAR to start fishing";
     }
 
+    public void SetInstructions(string text)
+    {
+        instructions_text.text = text;
+    }
+
     public void Attack(InputAction.CallbackContext context)
     {
+        if(caught || cutscenePlaying) return;
+
         if (context.performed)
         {
             Debug.Log("PRESSED");
