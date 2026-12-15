@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c4ce9599e164a4489371d102c479a3f, type: 3}
   m_Name: test1
   m_EditorClassIdentifier: Assembly-CSharp::AttackData
-  attackName: Test 1
+  attackName: knife
   description: 1
-  damage: 1
-  hitChance: 1
-  AttackableParts: []
+  damage: 2
+  hitChance: 0.85
+  AttackableParts:
+  - DorsalFin

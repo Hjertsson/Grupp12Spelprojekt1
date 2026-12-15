@@ -217,7 +217,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a68c82f588e3bee47a729711502dcabf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishPart
-  partName: Body
+  partName: DorsalFin
   Health: 4
   dodgeChance: 0
   isCritical: 1
@@ -1971,7 +1971,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a68c82f588e3bee47a729711502dcabf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishPart
-  partName: Body
+  partName: RearFin
   Health: 4
   dodgeChance: 0
   isCritical: 1
