@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "PlayerQuotaManager", menuName = "Scriptable Objects/PlayerQuotaManager")]
-public class PlayerStatManager : ScriptableObject
+public class PlayerStatManager
 {
     public static int FishesCaught = 0;
     public static int MaxHealth = 10;
@@ -28,13 +28,13 @@ public class PlayerStatManager : ScriptableObject
 
     public static void Save()
     {
-        PlayerPrefs.SetInt("CurrentDay",CurrentDay);
+        PlayerPrefs.SetInt("CurrentDay", CurrentDay);
         PlayerPrefs.Save();
         Debug.Log("saved");
     }
     public static void Load()
     {
-        CurrentDay = PlayerPrefs.GetInt("CurrentDay",1);
+        CurrentDay = PlayerPrefs.GetInt("CurrentDay", 1);
         Debug.Log("loaded");
         QuotaGoal = 2 * CurrentDay;
     }

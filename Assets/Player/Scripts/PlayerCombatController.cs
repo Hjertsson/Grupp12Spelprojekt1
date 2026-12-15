@@ -13,6 +13,7 @@ public class PlayerCombatController : MonoBehaviour
     [SerializeField] private GameObject popUp;
     [SerializeField] private GameObject combatCanvas;
     [SerializeField] private GameObject attackMenu;
+    private AttackMenuUI attackMenuUI;
     [SerializeField] private RectTransform HealthBar;
 
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
@@ -22,6 +23,7 @@ public class PlayerCombatController : MonoBehaviour
     float initLen = 0;
     private void Start()
     {
+        attackMenuUI = attackMenu.GetComponent<AttackMenuUI>();
         initLen = HealthBar.sizeDelta.y;
         HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
     }
@@ -40,6 +42,14 @@ public class PlayerCombatController : MonoBehaviour
             SceneManager.LoadScene("GameOverScene");
             Debug.Log("player died");
             return;
+        }
+    }
+    public void Attack(int amount)
+    {
+        if (!canAttack) return;
+        if (selectedPart)
+        {
+            selectedPart.Damage(amount);
         }
     }
 
@@ -61,32 +71,6 @@ public class PlayerCombatController : MonoBehaviour
         PlayerStatManager.FishesCaught++;
         popUp.SetActive(true);
         combatCanvas.SetActive(false);
-    }
-
-    public void Attack1()
-    {
-        if (!canAttack) return;
-        if (selectedPart)
-        {
-            selectedPart.Damage(1);
-        }
-    }
-
-    public void Attack2()
-    {
-        if (!canAttack) return;
-        if (selectedPart)
-        {
-            if (Random.Range(0, 2) == 0)
-            {
-                canAttack = false;
-                selectedPart.Damage(0);
-                Debug.Log("attack failed");
-                return;
-            }
-
-            selectedPart.Damage(2);
-        }
     }
 
     public void Continue()
@@ -113,9 +97,11 @@ public class PlayerCombatController : MonoBehaviour
 
     public void PartSelect(FishPart fishPart)
     {
+        if (selectedPart == fishPart) return;
         if (selectedPart != null)
             selectedPart.DeselectPart();
         attackMenu.SetActive(fishPart != null);
         selectedPart = fishPart;
+        attackMenuUI.MakeAttackButtons();
     }
 }

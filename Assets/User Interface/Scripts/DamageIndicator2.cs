@@ -19,7 +19,7 @@ public class DamageIndicator2 : MonoBehaviour
         if (player)
         {
             text.color = Color.red;
-            gameObject.transform.position = Camera.main.WorldToScreenPoint(new(-6, -1, 0));
+            gameObject.transform.position = Camera.main.WorldToScreenPoint(new(-7.5f, -2.5f, 0));
 
         }
         if (missed)
