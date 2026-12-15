@@ -1011,8 +1011,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishMutation
   enableWhenMutated:
   - {fileID: 7057767707908344477}
-  disableWhenMutated:
-  - {fileID: 0}
+  disableWhenMutated: []
   startDay: 2
   chancePerDay: 0.2
 --- !u!1 &4929226552181660966

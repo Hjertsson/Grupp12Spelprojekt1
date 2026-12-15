@@ -10,6 +10,7 @@ public class PlayerStatManager
     public static int CurrentDay = 1;
     public static int DayCount = 5;
     public static bool BottleCaught = false;
+    public static bool ExplosionSeen = false;
 
     public static bool CatchFish()
     {
@@ -47,5 +48,6 @@ public class PlayerStatManager
         CurrentDay = 1;
         DayCount = 5;
         BottleCaught = false;
+        ExplosionSeen = false;
     }
 }
