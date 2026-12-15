@@ -162,8 +162,9 @@ public class PlayerFishingController : MonoBehaviour
                 caught = true;
                 minigameActive = false;
                 minigameTimer = 0;
+                bool hasNotSeenMessage = PlayerStatManager.CurrentDay - 1 < message.Length;
 
-                if (!PlayerStatManager.BottleCaught)
+                if (!PlayerStatManager.BottleCaught && hasNotSeenMessage)
                 {
                     float bottleChance = (PlayerStatManager.FishesCaught + 1f) / PlayerStatManager.QuotaGoal;
 
