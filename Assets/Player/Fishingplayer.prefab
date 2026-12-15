@@ -535,6 +535,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a199897d458506842a295c35f9f101b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerFishingController
+  bottle: {fileID: 0}
   minWaitTime: 2
   maxWaitTime: 5
   minReactionTime: 0.8
@@ -585,6 +586,22 @@ MonoBehaviour:
           m_StringArgument: CameraShake
           m_BoolArgument: 0
         m_CallState: 2
+  messagePanel: {fileID: 0}
+  messageText: {fileID: 0}
+  message:
+  - "To the person finding this \r\n\r\nDo not trust the media. Do not believe what
+    you have been told. Everything is a lie. It might look like a letter from a crazy
+    person but trust me on this. Bad things are happening, and they will happen to
+    anyone that doesn't have the guts to reject this place and run away. \r\n\r\nSincerely,
+    a person looking out for mankind "
+  - "To whoever finds this, please, pass it on to an old man named Carl living in
+    Cloverfield. \r\n\r\nCarl, please come home. We all miss you. We hold no grudge
+    against you, and we are sorry for making you feel like no one took you seriously.
+    We were only trying to help you when we suggested that you need professional
+    help. Please contact us, come home or even sit down and talk for a bit. We can
+    still work things out. As we have no way of reaching you, we pray that this letter
+    may reach your hands. "
+  cutscenePlaying: 0
 --- !u!114 &1818109488305865950
 MonoBehaviour:
   m_ObjectHideFlags: 0
