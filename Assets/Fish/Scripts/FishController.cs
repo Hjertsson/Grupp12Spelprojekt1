@@ -20,6 +20,10 @@ public class FishController : MonoBehaviour
     {
     }
 
+    public void StartAttack()
+    {
+        StartCoroutine(Attack());
+    }
     public void TakeDamage(int amount)
     {
         Health -= amount;

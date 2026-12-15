@@ -18,6 +18,9 @@ public class PlayerCombatController : MonoBehaviour
 
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
+    [SerializeField, Range(0f, 1f)]
+    float escapeChance = 0.5f;
+
     public FishPart selectedPart;
     public bool canAttack = true;
     float initLen = 0;
@@ -56,7 +59,7 @@ public class PlayerCombatController : MonoBehaviour
     public void Miss()
     {
         var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
-        indicator.Setup(0, true);
+        indicator.Setup(0, true, false);
     }
 
     public void AttackIndicator(int damage)
@@ -92,7 +95,23 @@ public class PlayerCombatController : MonoBehaviour
         fishManager.spawnedFish = null;
         SceneManager.LoadScene("FishingScene");
         Debug.Log("Fish died");
+    }
 
+    public void Escape()
+    {
+        if(!canAttack) return;
+        canAttack = false;
+
+        if(Random.value < escapeChance)
+        {
+            fishManager.spawnedFish = null;
+            SceneManager.LoadScene("FishingScene");
+            return;
+        }
+
+        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
+        indicator.Setup(0, true, false, "You Failed to Escape!");
+        fishManager.spawnedFish.StartAttack();
     }
 
     public void PartSelect(FishPart fishPart)
