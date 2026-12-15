@@ -45,7 +45,7 @@ public class FishController : MonoBehaviour
         player.FishKilled(this);
         Debug.Log("FISH DEAD");
         Destroy(gameObject);
-        
+
     }
 
     public IEnumerator Attack()

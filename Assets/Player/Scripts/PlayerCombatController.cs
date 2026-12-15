@@ -13,16 +13,17 @@ public class PlayerCombatController : MonoBehaviour
     [SerializeField] private GameObject popUp;
     [SerializeField] private GameObject combatCanvas;
     [SerializeField] private GameObject attackMenu;
-    [SerializeField] private TMP_Text HealthText;
+    [SerializeField] private RectTransform HealthBar;
 
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
     FishPart selectedPart;
     public bool canAttack = true;
-
+    float initLen = 0;
     private void Start()
     {
-        HealthText.text = PlayerStatManager.Health + "/" + PlayerStatManager.MaxHealth;
+        initLen = HealthBar.sizeDelta.y;
+        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
     }
 
     public void TakeDamage(int amount)
@@ -32,7 +33,7 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
-        HealthText.text = PlayerStatManager.Health + "/" + PlayerStatManager.MaxHealth;
+        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
         if (PlayerStatManager.Health <= 0)
         {
             PlayerStatManager.Reset();
@@ -81,7 +82,7 @@ public class PlayerCombatController : MonoBehaviour
             if (Random.Range(0, 2) == 0)
             {
                 canAttack = false;
-                StartCoroutine(Miss());
+                selectedPart.Damage(0);
                 Debug.Log("attack failed");
                 return;
             }

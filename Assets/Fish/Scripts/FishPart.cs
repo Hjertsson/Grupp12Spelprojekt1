@@ -18,7 +18,7 @@ public class FishPart : MonoBehaviour
     GameObject[] showWhenDestroyed;
     [SerializeField]
     GameObject[] hideWhenDamaged;
-    [SerializeField] 
+    [SerializeField]
     GameObject[] showWhenDamaged;
 
     FishController controller;
@@ -43,22 +43,23 @@ public class FishPart : MonoBehaviour
     public void Damage(int damage)
     {
         player.canAttack = false;
-        if (Random.value < dodgeChance)
+        if (Random.value < dodgeChance || damage == 0)
         {
             StartCoroutine(player.Miss());
+            controller.TakeDamage(0);
             return;
         }
         player.AttackIndicator(damage);
         Health -= damage;
         text.text = partName + "\n" + Health + "/" + maxHealth;
 
-        if(Health > 0 && Health <= maxHealth / 2)
+        if (Health > 0 && Health <= maxHealth / 2)
         {
-            foreach(GameObject obj in hideWhenDamaged)
+            foreach (GameObject obj in hideWhenDamaged)
             {
                 obj.SetActive(false);
             }
-            foreach(GameObject obj in showWhenDamaged)
+            foreach (GameObject obj in showWhenDamaged)
             {
                 obj.SetActive(true);
             }
@@ -73,11 +74,11 @@ public class FishPart : MonoBehaviour
                 Debug.Log("Critical part destroyed");
             }
 
-               foreach(GameObject part in hideWhenDestroyed)
+            foreach (GameObject part in hideWhenDestroyed)
             {
                 part.SetActive(false);
             }
-            foreach(GameObject part in showWhenDestroyed)
+            foreach (GameObject part in showWhenDestroyed)
             {
                 part.SetActive(true);
             }
