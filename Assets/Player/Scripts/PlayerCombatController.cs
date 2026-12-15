@@ -17,7 +17,7 @@ public class PlayerCombatController : MonoBehaviour
 
     [SerializeField] private DamageIndicator2 damageIndicatorPrefab;
 
-    FishPart selectedPart;
+    public FishPart selectedPart;
     public bool canAttack = true;
     float initLen = 0;
     private void Start()
@@ -43,12 +43,10 @@ public class PlayerCombatController : MonoBehaviour
         }
     }
 
-    public IEnumerator Miss()
+    public void Miss()
     {
         var indicator = Instantiate(damageIndicatorPrefab, attackMenu.transform);
         indicator.Setup(0, true);
-        yield return new WaitForSeconds(1);
-        canAttack = true;
     }
 
     public void AttackIndicator(int damage)
@@ -115,6 +113,8 @@ public class PlayerCombatController : MonoBehaviour
 
     public void PartSelect(FishPart fishPart)
     {
+        if (selectedPart != null)
+            selectedPart.DeselectPart();
         attackMenu.SetActive(fishPart != null);
         selectedPart = fishPart;
     }

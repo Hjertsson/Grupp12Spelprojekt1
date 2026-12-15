@@ -1,15 +1,10 @@
 using System.Collections;
-using System.Collections.Generic;
-using TMPro;
-using Unity.Mathematics;
 using UnityEngine;
 
 public class FishController : MonoBehaviour
 {
     [SerializeField]
     private int damage = 1;
-    [SerializeField]
-    TMP_Text healthText;
     [HideInInspector]
     public int Health = 0;
     [HideInInspector]
@@ -23,7 +18,6 @@ public class FishController : MonoBehaviour
 
     public void UpdateHealthText()
     {
-        healthText.text = "Health: " + Health + "/" + maxHealth;
     }
 
     public void TakeDamage(int amount)
