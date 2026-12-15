@@ -974,7 +974,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f761cbc166241bf45a7c2feb57be26e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishController
-  damage: 1
+  damage: 0
   Health: 0
   maxHealth: 0
 --- !u!114 &1358884469797791668
@@ -993,12 +993,8 @@ MonoBehaviour:
   - {fileID: 8154863060045473206}
   - {fileID: 8777403551225496685}
   - {fileID: 3734555541431415147}
-  - {fileID: 0}
-  - {fileID: 0}
   disableWhenMutated:
   - {fileID: 892111475774978105}
-  - {fileID: 0}
-  - {fileID: 0}
   startDay: 2
   chancePerDay: 0.2
 --- !u!114 &2517736716077315967
@@ -1014,8 +1010,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishMutation
   enableWhenMutated:
-  - {fileID: 8993600131218234863}
-  - {fileID: 0}
+  - {fileID: 7057767707908344477}
   disableWhenMutated:
   - {fileID: 0}
   startDay: 2

@@ -1458,7 +1458,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f761cbc166241bf45a7c2feb57be26e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishController
-  damage: 1
+  damage: 0
   Health: 0
   maxHealth: 0
 --- !u!114 &4196424093328095254
