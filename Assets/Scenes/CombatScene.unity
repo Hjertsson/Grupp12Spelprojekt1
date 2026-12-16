@@ -964,6 +964,21 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 617eeba2bcf825243ad69d4b3f605142, type: 3}
+--- !u!1 &378275128 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4782741741263897604, guid: 617eeba2bcf825243ad69d4b3f605142, type: 3}
+  m_PrefabInstance: {fileID: 378275127}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &378275129 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 761551349874643369, guid: 617eeba2bcf825243ad69d4b3f605142, type: 3}
+  m_PrefabInstance: {fileID: 378275127}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &378275130 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2982524403886470489, guid: 617eeba2bcf825243ad69d4b3f605142, type: 3}
+  m_PrefabInstance: {fileID: 378275127}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &390174657
 GameObject:
   m_ObjectHideFlags: 0
@@ -1610,6 +1625,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCombatController
   fishManager: {fileID: 1539077156}
+  bloodSplatters:
+  - {fileID: 378275129}
+  - {fileID: 378275130}
+  - {fileID: 378275128}
   popUp: {fileID: 1025713340}
   combatCanvas: {fileID: 1397508268}
   attackMenu: {fileID: 1365379211}
