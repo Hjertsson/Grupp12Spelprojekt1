@@ -6,7 +6,7 @@ public class PlayerStatManager
     public static int FishesCaught = 0;
     public static int MaxHealth = 10;
     public static int Health = MaxHealth;
-    public static int QuotaGoal = 2;
+    public static int QuotaGoal = 1;
     public static int CurrentDay = 1;
     public static int DayCount = 5;
     public static bool BottleCaught = false;

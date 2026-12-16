@@ -58,7 +58,7 @@ public class PlayerFishingController : MonoBehaviour
     {
         bottle.SetActive(false);
         messagePanel.SetActive(false);
-        instructions_text.text = "Press SPACEBAR to start fishing";
+        instructions_text.text = "Click to start fishing";
     }
 
     // Update is called once per frame

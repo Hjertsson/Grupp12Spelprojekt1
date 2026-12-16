@@ -1783,7 +1783,8 @@ MonoBehaviour:
   Health: 15
   dodgeChance: 0
   isCritical: 1
-  hideWhenDestroyed: []
+  hideWhenDestroyed:
+  - {fileID: 0}
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []
@@ -2171,7 +2172,8 @@ MonoBehaviour:
   Health: 15
   dodgeChance: 0.5
   isCritical: 0
-  hideWhenDestroyed: []
+  hideWhenDestroyed:
+  - {fileID: 7219202534307431504}
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []

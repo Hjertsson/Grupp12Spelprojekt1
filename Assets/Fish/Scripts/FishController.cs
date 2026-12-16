@@ -4,7 +4,7 @@ using UnityEngine;
 public class FishController : MonoBehaviour
 {
     [SerializeField]
-    private int damage = 1;
+    private int damage = 0;
     [SerializeField, Range(0f, 1f)]
     float hitChance = 0.25f;
     [HideInInspector]
@@ -15,13 +15,14 @@ public class FishController : MonoBehaviour
     [SerializeField]    
     GameObject[] attackAnimations;
 
-    void Start()
+    void Awake()
     {
         player = FindAnyObjectByType<PlayerCombatController>();
     }
 
     public void UpdateHealthText()
     {
+        player.UpdateFishHealth(Health, maxHealth);
     }
 
     public void StartAttack()

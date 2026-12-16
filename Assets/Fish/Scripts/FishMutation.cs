@@ -5,7 +5,7 @@ public class FishMutation : MonoBehaviour
     [SerializeField] GameObject[] enableWhenMutated;
     [SerializeField] GameObject[] disableWhenMutated;
     [SerializeField] int startDay = 2;
-    [SerializeField] float chancePerDay = 0.2f;
+    [SerializeField] float chancePerDay = 0.15f;
     [SerializeField] int damageBonus = 1;
 
     void Awake()

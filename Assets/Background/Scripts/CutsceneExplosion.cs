@@ -30,6 +30,6 @@ public class CutsceneExplosion : MonoBehaviour
         yield return new WaitForSeconds(cutsceneLength);
 
         player.cutscenePlaying = false;
-        player.SetInstructions("Press SPACEBAR to start fishing");
+        player.SetInstructions("Click to start fishing");
     }
 }
