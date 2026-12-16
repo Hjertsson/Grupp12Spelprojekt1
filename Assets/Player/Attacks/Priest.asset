@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AttackData
   attackName: Priest (hit)
   description: 'A small baton designed to finish the kill. It has a high chance to
-    hit but might have to used multiple times. '
+    hit but might have to be used multiple times. '
   damage: 1
   hitChance: 1
   AttackableParts: []

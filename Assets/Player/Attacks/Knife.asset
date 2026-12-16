@@ -13,11 +13,14 @@ MonoBehaviour:
   m_Name: Knife
   m_EditorClassIdentifier: Assembly-CSharp::AttackData
   attackName: knife (slash)
-  description: decent change to hit and deals decent damage
+  description: 'A regular fishing knife. It has a decent chance to hit and deals
+    decent damage. Most likely wasn''t thought to be used in this way.  '
   damage: 2
   hitChance: 0.85
   AttackableParts:
   - DorsalFin
   - RearFin
   - MutatedHead
+  - Body
+  - fin
   handsState: switchKnife
