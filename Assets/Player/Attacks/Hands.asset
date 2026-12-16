@@ -18,3 +18,4 @@ MonoBehaviour:
   hitChance: 0.5
   AttackableParts:
   - head
+  handsState: switchGrab

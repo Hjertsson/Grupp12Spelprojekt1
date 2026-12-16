@@ -18,3 +18,4 @@ MonoBehaviour:
   damage: 1
   hitChance: 1
   AttackableParts: []
+  handsState: switchPriest

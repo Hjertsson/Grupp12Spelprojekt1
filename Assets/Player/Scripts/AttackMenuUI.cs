@@ -12,6 +12,9 @@ public class AttackMenuUI : MonoBehaviour
     public GameObject descriptionPanel;
     public TMP_Text descriptionTitleText;
     public TMP_Text descriptionBodyText;
+    
+    //så den ändrar animationer för händerna 
+    public ButtonChangeHands combatHands;
 
     private void Start()
     {
@@ -48,6 +51,9 @@ public class AttackMenuUI : MonoBehaviour
             {
                 // buttonText.text = $"{attack.attackName} ({attack.damage} DMG | {attack.hitChance * 100:0}%)";
                 buttonText.text = attack.attackName;
+                
+                //for ahand animations
+                combatHands.switchAnim = attack.handsState;
             }
             AttackData currentAttack = attack;
             newButton.onClick.AddListener(() => OnAttackClicked(currentAttack));
