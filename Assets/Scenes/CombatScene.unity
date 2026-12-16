@@ -6108,6 +6108,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CombatHands
       objectReference: {fileID: 0}
+    - target: {fileID: 6620313537724216450, guid: 0d312e63074cfec47a4ddaeaec4428d2, type: 3}
+      propertyPath: m_Name
+      value: HandsSprite
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
