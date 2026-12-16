@@ -20,3 +20,4 @@ MonoBehaviour:
   - DorsalFin
   - RearFin
   - MutatedHead
+  handsState: switchKnife

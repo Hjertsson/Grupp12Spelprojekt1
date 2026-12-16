@@ -4130,6 +4130,7 @@ MonoBehaviour:
   descriptionPanel: {fileID: 1946754363}
   descriptionTitleText: {fileID: 429817666}
   descriptionBodyText: {fileID: 475787774}
+  combatHands: {fileID: 3966565140206157672, guid: 54a0d3bc07edfad4c996a5a9ec9c32c3, type: 3}
 --- !u!1 &1376592442
 GameObject:
   m_ObjectHideFlags: 0
@@ -6493,8 +6494,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1992929453
+  m_SortingLayer: -3
   m_SortingOrder: -11
   m_MaskInteraction: 0
   m_Sprite: {fileID: 344419329864518329, guid: 7eb38bba8a2211946bd5ee4191ed205f, type: 3}
