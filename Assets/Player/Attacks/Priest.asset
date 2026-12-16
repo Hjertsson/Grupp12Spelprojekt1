@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c4ce9599e164a4489371d102c479a3f, type: 3}
   m_Name: Priest
   m_EditorClassIdentifier: Assembly-CSharp::AttackData
-  attackName: Priest
-  description: test description
+  attackName: Priest (hit)
+  description: 'A small baton designed to finish the kill. It has a high chance to
+    hit but might have to used multiple times. '
   damage: 1
   hitChance: 1
   AttackableParts: []
