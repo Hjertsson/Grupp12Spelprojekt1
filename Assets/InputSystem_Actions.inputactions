@@ -51,7 +51,7 @@
                 {
                     "name": "",
                     "id": "8e9ae23a-19f2-46dc-92bb-15fc267d7da4",
-                    "path": "<Keyboard>/space",
+                    "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",

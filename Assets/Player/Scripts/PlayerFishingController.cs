@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using TMPro;
@@ -32,6 +33,7 @@ public class PlayerFishingController : MonoBehaviour
     [SerializeField]
     private GameObject PauseMenuObject;
     private bool paused = false;
+    bool pointOverUi = false;
     
     //för visuella effekter & scene transitions
     public UnityEvent OnSceneChange;
@@ -62,6 +64,7 @@ public class PlayerFishingController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        pointOverUi = EventSystem.current.IsPointerOverGameObject();
         if(caught) return;
         if (minigameTimer > 0)
         {
@@ -132,7 +135,7 @@ public class PlayerFishingController : MonoBehaviour
         animator.SetBool("isReeling", false);
         caught = false;
         fishing = false;
-        instructions_text.text = "Press SPACEBAR to start fishing";
+        instructions_text.text = "Click anyhwere to start fishing";
     }
 
     public void SetInstructions(string text)
@@ -147,7 +150,7 @@ public class PlayerFishingController : MonoBehaviour
         if (context.performed)
         {
             Debug.Log("PRESSED");
-            if(caught) return;
+            if(caught || pointOverUi) return;
             if (!minigameActive && fishing)
             {
                 fishing = false;
@@ -187,7 +190,7 @@ public class PlayerFishingController : MonoBehaviour
                 Debug.Log(catchTime + "CatchTime");
                 fishing = true;
                 animator.SetBool("isFishing",true);
-                instructions_text.text = "Press SPACEBAR when a fish bites";
+                instructions_text.text = "Click when a fish bites";
             }
         }
     }
