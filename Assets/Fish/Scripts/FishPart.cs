@@ -78,7 +78,10 @@ public class FishPart : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
     }
     public void DeselectPart()
     {
-        spriteRenderer.material = originalMaterial;
+        foreach (SpriteRenderer renderer in GetComponentsInChildren<SpriteRenderer>())
+        {
+            renderer.material = originalMaterial;
+        }
     }
     public void Damage(int damage)
     {
