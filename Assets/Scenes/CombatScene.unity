@@ -3823,8 +3823,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 23c67ff95d0936e4bbc660cce7938a92, type: 2}
   - {fileID: 11400000, guid: f95fa40fa6580a94e9c82837cafec849, type: 2}
   - {fileID: 11400000, guid: a6716c4a43b17e34595333cbe28218f5, type: 2}
-  - {fileID: 11400000, guid: caa60e7fd604583419d82695f04cbc57, type: 2}
-  - {fileID: 11400000, guid: 651ada861912a0c4fbbd3b7204d8395f, type: 2}
   buttonContainer: {fileID: 606259676}
   attackButtonPrefab: {fileID: 1209790455326618991, guid: 54a0d3bc07edfad4c996a5a9ec9c32c3, type: 3}
   player: {fileID: 522770057}
