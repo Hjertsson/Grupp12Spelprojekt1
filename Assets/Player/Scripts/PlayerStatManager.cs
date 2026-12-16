@@ -12,6 +12,10 @@ public class PlayerStatManager
     public static bool BottleCaught = false;
     public static bool ExplosionSeen = false;
 
+    public static int HealthItems = 2;
+    public const int HealthItemsLimit = 2;
+    public const int HealthItemHeal = 4;
+
     public static bool CatchFish()
     {
         if (FishesCaught >= QuotaGoal)
@@ -20,6 +24,7 @@ public class PlayerStatManager
             FishesCaught = 0;
             QuotaGoal += 1;
             BottleCaught = false;
+            HealthItems = HealthItemsLimit;
             Debug.Log("Quota Reached");
             Save();
             return true;
@@ -31,12 +36,11 @@ public class PlayerStatManager
     {
         PlayerPrefs.SetInt("CurrentDay", CurrentDay);
         PlayerPrefs.Save();
-        Debug.Log("saved");
     }
     public static void Load()
     {
         CurrentDay = PlayerPrefs.GetInt("CurrentDay", 1);
-        Debug.Log("loaded");
+        HealthItems = HealthItemsLimit;
         QuotaGoal = CurrentDay + 1;
     }
 
@@ -49,5 +53,6 @@ public class PlayerStatManager
         DayCount = 5;
         BottleCaught = false;
         ExplosionSeen = false;
+        HealthItems = HealthItemsLimit;
     }
 }

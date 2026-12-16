@@ -31,8 +31,7 @@ public class PlayerCombatController : MonoBehaviour
     {
         attackMenuUI = attackMenu.GetComponent<AttackMenuUI>();
         initLen = HealthBar.sizeDelta.y;
-        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
-        UpdateBlood();
+        UpdateaHealthUI();
     }
 
     public void TakeDamage(int amount)
@@ -42,8 +41,7 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
-        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
-        UpdateBlood();
+        UpdateaHealthUI();
         if (PlayerStatManager.Health <= 0)
         {
             PlayerStatManager.Reset();
@@ -77,6 +75,13 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(damage, false);
 
+    }
+
+    void UpdateaHealthUI()
+    {
+        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
+        UpdateBlood();
+        
     }
 
     public void UpdateBlood()
