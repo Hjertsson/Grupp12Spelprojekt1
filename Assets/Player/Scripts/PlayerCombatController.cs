@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using Random = UnityEngine.Random;
 
@@ -12,7 +13,7 @@ public class PlayerCombatController : MonoBehaviour
 
     [SerializeField]
     GameObject[] bloodSplatters;
-
+    [SerializeField] Image FishHealthFill;
     [SerializeField] private GameObject popUp;
     [SerializeField] private GameObject combatCanvas;
     [SerializeField] private GameObject attackMenu;
@@ -23,6 +24,9 @@ public class PlayerCombatController : MonoBehaviour
 
     [SerializeField, Range(0f, 1f)]
     float escapeChance = 0.5f;
+    [SerializeField] TMP_Text HealthItemDescription;
+
+    [SerializeField] TMP_Text fishHealthText;
 
     public FishPart selectedPart;
     public bool canAttack = true;
@@ -31,8 +35,8 @@ public class PlayerCombatController : MonoBehaviour
     {
         attackMenuUI = attackMenu.GetComponent<AttackMenuUI>();
         initLen = HealthBar.sizeDelta.y;
-        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
-        UpdateBlood();
+        UpdateaHealthUI();
+        UpdateItemText();
     }
 
     public void TakeDamage(int amount)
@@ -42,13 +46,11 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
-        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
-        UpdateBlood();
+        UpdateaHealthUI();
         if (PlayerStatManager.Health <= 0)
         {
             PlayerStatManager.Reset();
             SceneManager.LoadScene("GameOverScene");
-            Debug.Log("player died");
             return;
         }
     }
@@ -59,6 +61,12 @@ public class PlayerCombatController : MonoBehaviour
         {
             selectedPart.Damage(amount);
         }
+    }
+
+    public void FishMiss()
+    {
+        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
+        indicator.Setup(0, true, false, "The fish tried to attack you, but it missed!");
     }
 
     public void Miss()
@@ -72,6 +80,38 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(damage, false);
 
+    }
+
+    void UpdateaHealthUI()
+    {
+        HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
+        UpdateBlood();
+        
+    }
+
+    public void UpdateFishHealth(int health, int maxHealth)
+    {
+        if(maxHealth <= 0) return;
+        FishHealthFill.fillAmount = Mathf.Max(health, 0) / (float)maxHealth;
+    }
+
+    public void UseHealthItem()
+    {
+        if (!canAttack) return;
+        if(PlayerStatManager.HealthItems <= 0) return;
+        if(PlayerStatManager.Health >= PlayerStatManager.MaxHealth) return;
+
+        PlayerStatManager.Health = Mathf.Min(PlayerStatManager.Health + PlayerStatManager.HealthItemHeal, PlayerStatManager.MaxHealth);
+
+        PlayerStatManager.HealthItems--;
+
+        UpdateaHealthUI();
+        UpdateItemText();
+    }
+
+    void UpdateItemText()
+    {
+        HealthItemDescription.text = "Bandage("+ PlayerStatManager.HealthItems + " left)";
     }
 
     public void UpdateBlood()
@@ -96,21 +136,19 @@ public class PlayerCombatController : MonoBehaviour
     {
         if (PlayerStatManager.CatchFish())
         {
-            if (PlayerStatManager.CurrentDay == PlayerStatManager.DayCount)
+            if(PlayerStatManager.CurrentDay > PlayerStatManager.DayCount)
             {
-
-            }
-            else
-            {
-                Debug.Log("NightScene");
-                SceneManager.LoadScene("NightScene");
+                PlayerStatManager.Reset();
+                PlayerStatManager.Save();
+                SceneManager.LoadScene("HuvudMeny");
                 return;
             }
+
+            SceneManager.LoadScene("NightScene");
+            return;
         }
-        Debug.Log(PlayerStatManager.FishesCaught + " fishes caught");
-        fishManager.spawnedFish = null;
+
         SceneManager.LoadScene("FishingScene");
-        Debug.Log("Fish died");
     }
 
     public void Escape()

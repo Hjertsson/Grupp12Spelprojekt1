@@ -127,7 +127,8 @@ public class FishPart : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
                 part.SetActive(true);
             }
 
-            Destroy(gameObject);
+            GetComponent<PolygonCollider2D>().enabled = false;
+            enabled = false;
             player.PartSelect(null);
         }
         controller.TakeDamage(damage);

@@ -220,7 +220,7 @@ MonoBehaviour:
   partName: DorsalFin
   Health: 4
   dodgeChance: 0
-  isCritical: 1
+  isCritical: 0
   hideWhenDestroyed:
   - {fileID: 2297844335497187028}
   showWhenDestroyed: []
@@ -1459,6 +1459,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishController
   damage: 0
+  hitChance: 0.25
   Health: 0
   maxHealth: 0
   attackAnimations:
@@ -1481,7 +1482,8 @@ MonoBehaviour:
   disableWhenMutated:
   - {fileID: 9025170588720285530}
   startDay: 2
-  chancePerDay: 0.2
+  chancePerDay: 0.15
+  damageBonus: 1
 --- !u!114 &7871309674918514473
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1499,7 +1501,8 @@ MonoBehaviour:
   disableWhenMutated:
   - {fileID: 4219747400941344231}
   startDay: 2
-  chancePerDay: 0.2
+  chancePerDay: 0.15
+  damageBonus: 1
 --- !u!1 &6825750806464380436
 GameObject:
   m_ObjectHideFlags: 0
@@ -1780,7 +1783,8 @@ MonoBehaviour:
   Health: 15
   dodgeChance: 0
   isCritical: 1
-  hideWhenDestroyed: []
+  hideWhenDestroyed:
+  - {fileID: 0}
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []
@@ -1977,7 +1981,7 @@ MonoBehaviour:
   partName: RearFin
   Health: 4
   dodgeChance: 0
-  isCritical: 1
+  isCritical: 0
   hideWhenDestroyed:
   - {fileID: 6923232127001402919}
   showWhenDestroyed: []
@@ -2168,7 +2172,8 @@ MonoBehaviour:
   Health: 15
   dodgeChance: 0.5
   isCritical: 0
-  hideWhenDestroyed: []
+  hideWhenDestroyed:
+  - {fileID: 7219202534307431504}
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []
