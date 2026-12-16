@@ -3144,7 +3144,7 @@ GameObject:
   - component: {fileID: 6810465919469162984}
   - component: {fileID: 3707626143252034523}
   m_Layer: 0
-  m_Name: Perch-normal
+  m_Name: Perch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3180,6 +3180,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishController
   damage: 0
+  hitChance: 0.25
   Health: 0
   maxHealth: 0
   attackAnimations:
@@ -3202,7 +3203,8 @@ MonoBehaviour:
   disableWhenMutated:
   - {fileID: 3745742808611600418}
   startDay: 2
-  chancePerDay: 0.2
+  chancePerDay: 0.15
+  damageBonus: 1
 --- !u!114 &3707626143252034523
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3219,4 +3221,5 @@ MonoBehaviour:
   - {fileID: 5928734644766562817}
   disableWhenMutated: []
   startDay: 2
-  chancePerDay: 0.2
+  chancePerDay: 0.15
+  damageBonus: 1

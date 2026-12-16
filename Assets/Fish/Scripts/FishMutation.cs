@@ -6,6 +6,7 @@ public class FishMutation : MonoBehaviour
     [SerializeField] GameObject[] disableWhenMutated;
     [SerializeField] int startDay = 2;
     [SerializeField] float chancePerDay = 0.2f;
+    [SerializeField] int damageBonus = 1;
 
     void Awake()
     {
@@ -19,6 +20,8 @@ public class FishMutation : MonoBehaviour
         {
             return;
         }
+
+        GetComponent<FishController>().AddDamage(damageBonus);
         foreach(GameObject obj in enableWhenMutated)
         {
             obj.SetActive(true);

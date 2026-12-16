@@ -48,7 +48,6 @@ public class PlayerCombatController : MonoBehaviour
         {
             PlayerStatManager.Reset();
             SceneManager.LoadScene("GameOverScene");
-            Debug.Log("player died");
             return;
         }
     }
@@ -59,6 +58,12 @@ public class PlayerCombatController : MonoBehaviour
         {
             selectedPart.Damage(amount);
         }
+    }
+
+    public void FishMiss()
+    {
+        var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
+        indicator.Setup(0, true, false, "The fish tried to attack you, but it missed!");
     }
 
     public void Miss()

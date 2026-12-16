@@ -18,7 +18,7 @@ public class PlayerStatManager
         {
             CurrentDay++;
             FishesCaught = 0;
-            QuotaGoal += 2;
+            QuotaGoal += 1;
             BottleCaught = false;
             Debug.Log("Quota Reached");
             Save();
@@ -37,7 +37,7 @@ public class PlayerStatManager
     {
         CurrentDay = PlayerPrefs.GetInt("CurrentDay", 1);
         Debug.Log("loaded");
-        QuotaGoal = 2 * CurrentDay;
+        QuotaGoal = CurrentDay + 1;
     }
 
     public static void Reset()
