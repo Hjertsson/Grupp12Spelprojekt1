@@ -10,6 +10,8 @@ public class FishController : MonoBehaviour
     [HideInInspector]
     public int maxHealth = 0;
     PlayerCombatController player;
+    [SerializeField]    
+    GameObject[] attackAnimations;
 
     void Start()
     {
@@ -48,8 +50,14 @@ public class FishController : MonoBehaviour
 
     public IEnumerator Attack()
     {
-        //do an animation or something
-        yield return new WaitForSeconds(1f);
+        yield return new WaitForSeconds(0.5f);
+
+        GameObject animationPrefab = attackAnimations[Random.Range(0, attackAnimations.Length)];
+        GameObject effect = Instantiate(animationPrefab);
+        Destroy(effect, 0.6f);
+        
+    
+        yield return new WaitForSeconds(0.3f);
         player.TakeDamage(damage);
     }
 }

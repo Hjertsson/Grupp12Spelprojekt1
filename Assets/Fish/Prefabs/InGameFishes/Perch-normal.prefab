@@ -3182,6 +3182,9 @@ MonoBehaviour:
   damage: 0
   Health: 0
   maxHealth: 0
+  attackAnimations:
+  - {fileID: 4333601630365187643, guid: 63d7de49409085040aa39a47dc0c4f23, type: 3}
+  - {fileID: 7530760746601881476, guid: 37610b3c3414a284fb3eed0087f65189, type: 3}
 --- !u!114 &6810465919469162984
 MonoBehaviour:
   m_ObjectHideFlags: 0
