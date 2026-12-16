@@ -10,6 +10,9 @@ public class PlayerCombatController : MonoBehaviour
     [SerializeField]
     FishManager fishManager;
 
+    [SerializeField]
+    GameObject[] bloodSplatters;
+
     [SerializeField] private GameObject popUp;
     [SerializeField] private GameObject combatCanvas;
     [SerializeField] private GameObject attackMenu;
@@ -29,6 +32,7 @@ public class PlayerCombatController : MonoBehaviour
         attackMenuUI = attackMenu.GetComponent<AttackMenuUI>();
         initLen = HealthBar.sizeDelta.y;
         HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
+        UpdateBlood();
     }
 
     public void TakeDamage(int amount)
@@ -39,6 +43,7 @@ public class PlayerCombatController : MonoBehaviour
         indicator.Setup(amount, false, true);
         PlayerStatManager.Health -= amount;
         HealthBar.sizeDelta = new Vector2(50, PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth * initLen);
+        UpdateBlood();
         if (PlayerStatManager.Health <= 0)
         {
             PlayerStatManager.Reset();
@@ -67,6 +72,17 @@ public class PlayerCombatController : MonoBehaviour
         var indicator = Instantiate(damageIndicatorPrefab, combatCanvas.transform);
         indicator.Setup(damage, false);
 
+    }
+
+    public void UpdateBlood()
+    {
+        float healthValue = PlayerStatManager.Health / (float)PlayerStatManager.MaxHealth;
+        int count = Mathf.FloorToInt((1f - healthValue) * (bloodSplatters.Length + 1));
+
+        for (int i = 0; i < bloodSplatters.Length; i++)
+        {
+            bloodSplatters[i].SetActive(i < count);
+        }
     }
 
     public void FishKilled(FishController fish)
