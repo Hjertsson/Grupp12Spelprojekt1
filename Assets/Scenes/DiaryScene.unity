@@ -304,8 +304,8 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1027298323}
   - {fileID: 1526109099}
+  - {fileID: 1027298323}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -542,6 +542,168 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 670125055}
   m_CullTransparentMesh: 1
+--- !u!1 &916495083
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 916495085}
+  - component: {fileID: 916495084}
+  m_Layer: 0
+  m_Name: DiaryManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &916495084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 916495083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8152a0e1761bd3540be028428f71774c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiaryManager
+  diaryText: {fileID: 1027298324}
+  entries:
+  - 'I woke up earlier than I usually would have. My neighbor, Carl, the
+
+    old
+    man with the camouflage patterned jacket is making a fuss
+
+    again. He seems
+    nice but is usually kept to himself. This morning he
+
+    arrived with a truck
+    full of new supplies for his bunker. He always
+
+    goes on about the end of
+    the world, and that "An apocalypse is sure
+
+    to come." Anyways the sound
+    of him throwing the old stuff out and
+
+    restocking it with new supplies made
+    it hard to fall asleep again.'
+  - 'Today is one of those days where I cannot help myself but reminisce
+
+    about
+    the life I left behind. Moving to Abeltovft gave me the peace I
+
+    always
+    wanted. A sense of freedom is not possible to achieve in the
+
+    old country.
+    This is one of those days where I can just fish and be
+
+    alone with my thoughts,
+    with the sun on my face and the calming
+
+    sounds of the forest. I am free,
+    right where I belong.'
+  - 'That crazy old man saved us all. Carl screamed at everyone nearby
+
+    to enter
+    his bunker. Not everyone made it in there before we had to
+
+    close the hatch,
+    but that was maybe for the best. It is already getting
+
+    crammed down here,
+    and supplies are getting scarce. As Carl is the
+
+    reason we are all still
+    alive, it was only natural for him to proclaim
+
+    himself as the "leader"
+    in this bunker. As I am the only professional
+
+    fisherman here, he has put
+    me on duty to fish so that everyone can
+
+    eat. I still can''t get the sight
+    out of my head, the explosion and the
+
+    screams, the feeling of the entire
+    world slowing down. This will
+
+    haunt me for a very long time.'
+  - 'Carl is starting to act like a Tyrant. Giving orders right and left, while
+
+    he
+    is living the dream down there in his bunker, livingof off
+
+    everyone''s
+    hard work. He says we should be "grateful" and that we
+
+    at least owe him
+    this for saving our lives. One elderly woman tried to
+
+    refuse his orders
+    and let''s just say that after a private talk with him,
+
+    she was more than
+    willing to get back to work. I think that to him we
+
+    are only means to an
+    end. He is starting to enjoy this sense of
+
+    superiority a little too much.'
+  - 'The gasmask I got from Carl isn''t much help anymore. My arms are
+
+    getting
+    itchy and red, and my head is in a constant state of pain. The
+
+    group in
+    the bunker, or as Carl calls us, "The Family" has gone into a
+
+    state of
+    acceptance. A clear hierarchy between everyone has
+
+    already started forming,
+    and Carl is at the top. He has even started
+
+    hosting mandatory praying sessions
+    and is now expecting offerings.
+
+    He is crazy to think that I would ever
+    fall for his bullshit. I am doing
+
+    what I can to survive and as soon as
+    our country gets whatever is
+
+    wrong out there fixed, then I am getting as
+    far away from here as
+
+    possible. Maybe I can move closer to my family out
+    in the old
+
+    country and start a new life. I just have to hold on for a little
+    while
+
+    longer.'
+--- !u!4 &916495085
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 916495083}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.21, y: 1.05, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1027298322
 GameObject:
   m_ObjectHideFlags: 0
@@ -567,7 +729,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1027298322}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -576,7 +738,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.29700002, y: 0.87733346}
   m_AnchorMax: {x: 0.29700002, y: 0.87733346}
-  m_AnchoredPosition: {x: 31, y: -110.9}
+  m_AnchoredPosition: {x: 31, y: -110.900024}
   m_SizeDelta: {x: 636.798, y: 221.8073}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1027298324
@@ -599,9 +761,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Gone Fishing
-
-'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -628,8 +788,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 86
-  m_fontSizeBase: 86
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -972,3 +1132,4 @@ SceneRoots:
   - {fileID: 321767317}
   - {fileID: 1759779938}
   - {fileID: 1648488936}
+  - {fileID: 916495085}

@@ -136,14 +136,6 @@ public class PlayerCombatController : MonoBehaviour
     {
         if (PlayerStatManager.CatchFish())
         {
-            if(PlayerStatManager.CurrentDay > PlayerStatManager.DayCount)
-            {
-                PlayerStatManager.Reset();
-                PlayerStatManager.Save();
-                SceneManager.LoadScene("HuvudMeny");
-                return;
-            }
-
             SceneManager.LoadScene("NightScene");
             return;
         }
