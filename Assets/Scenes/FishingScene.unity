@@ -6888,6 +6888,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 990590513598396614, guid: 5494bc70f0f6af542be92a9122eb9d40, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 990590513598396614, guid: 5494bc70f0f6af542be92a9122eb9d40, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -2107743301
+      objectReference: {fileID: 0}
     - target: {fileID: 5715712819063229445, guid: 5494bc70f0f6af542be92a9122eb9d40, type: 3}
       propertyPath: m_Name
       value: bottle
