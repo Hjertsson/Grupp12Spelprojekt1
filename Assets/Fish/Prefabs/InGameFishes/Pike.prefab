@@ -1459,7 +1459,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishController
   damage: 0
-  hitChance: 0.25
+  hitChance: 0.4
   Health: 0
   maxHealth: 0
   attackAnimations:
@@ -2170,7 +2170,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishPart
   partName: Mutated Head
   Health: 15
-  dodgeChance: 0.5
+  dodgeChance: 0.25
   isCritical: 0
   hideWhenDestroyed:
   - {fileID: 7219202534307431504}
@@ -2507,7 +2507,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishPart
   partName: Head
   Health: 2
-  dodgeChance: 0.5
+  dodgeChance: 0.25
   isCritical: 1
   hideWhenDestroyed:
   - {fileID: 9025170588720285530}
