@@ -4700,6 +4700,8 @@ MonoBehaviour:
     fishPrefab: {fileID: 4847301159282783358, guid: 69dea98162e42f74693c853a86d4a0f7, type: 3}
   - weight: 1
     fishPrefab: {fileID: 4847301159282783358, guid: ba8354a4f3de0d74e9b8cb00ae9200a2, type: 3}
+  - weight: 1
+    fishPrefab: {fileID: 2622910319391893809, guid: 2bd4b5c03406539489c9c60356d809cd, type: 3}
   spawnedFish: {fileID: 0}
 --- !u!95 &1539077158
 Animator:
