@@ -23,10 +23,7 @@ public class CutsceneExplosion : MonoBehaviour
     {
         PlayerFishingController player = FindAnyObjectByType<PlayerFishingController>();
         player.cutscenePlaying = true;
-        player.SetInstructions("Oh, what is that?");
-        yield return new WaitForSeconds(3f);
-        player.SetInstructions("Well, I guess I was right in the end");
-
+        player.SetInstructions("Oh, what is that noise?");
 
         animator.SetTrigger("FirstTime");
         yield return new WaitForSeconds(cutsceneLength);
