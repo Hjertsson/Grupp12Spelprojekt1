@@ -705,11 +705,6 @@ MonoBehaviour:
   messagePanel: {fileID: 0}
   messageText: {fileID: 0}
   message:
-  - "To the person finding this \r\n\r\nDo not trust the media. Do not believe what
-    you have been told. Everything is a lie. It might look like a letter from a crazy
-    person but trust me on this. Bad things are happening, and they will happen to
-    anyone that doesn't have the guts to reject this place and run away. \r\n\r\nSincerely,
-    a person looking out for mankind "
   - 'To whoever finds this, please, pass it on to an old man named Carl
 
     living
@@ -735,9 +730,6 @@ MonoBehaviour:
     hands.
 
     Your family that loves you '
-  - "Jeh ttim nman r\xE4 Divad. teD r\xE4h r\xE4 tte tgilmeh ednaleddem. mO ud\r\nnak
-    as\xE4l atted \xE5s r\xE4 ud trams. akcikS eradiv \xE5s iv nak ar\xF6g ne ajdek.\r\nkcaT,
-    ned eksnak remmok akabllit nog\xE5n gn\xE5g, \xE5djeh!"
   - 'Wary of my real identity, I have decided to send this message this
 
     way

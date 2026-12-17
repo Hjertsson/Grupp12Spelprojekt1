@@ -15,7 +15,7 @@ public class PlayerStatManager
     public const int HealthItemsLimit = 2;
     public const int HealthItemHeal = 4;
 
-    public static readonly int[] BottlesPerDay = {2, 2, 1, 1, 2};
+    public static readonly int[] BottlesPerDay = {1, 1, 1, 1, 2};
     public static int BottlesFoundToday = 0;
     public static int MessagesRead = 0;
 
