@@ -237,7 +237,7 @@ MonoBehaviour:
   showWhenDestroyed: []
   hideWhenDamaged: []
   showWhenDamaged: []
-  damagedSprite: {fileID: 0}
+  damagedSprite: {fileID: -5556341360572268297, guid: 14bf29190e0c1ef4b9c5cebb5a7edf7d, type: 3}
   hoverMaterial: {fileID: -876546973899608171, guid: 8535e4b8ff39fde418978872875f3363, type: 3}
 --- !u!1 &1306837404816524494
 GameObject:
