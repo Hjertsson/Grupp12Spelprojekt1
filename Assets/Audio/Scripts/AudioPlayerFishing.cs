@@ -4,6 +4,7 @@ public class AudioPlayerFishing : MonoBehaviour
 {
   [SerializeField] private AudioSource  audioSource;
   public AudioClip castSound;
+  public AudioClip splashSound;
   public AudioClip reelingSound;
   public AudioClip catchSound;
   public AudioClip biteSound;
@@ -26,5 +27,10 @@ public class AudioPlayerFishing : MonoBehaviour
   public void PlayBiteSound()
   {
     audioSource.PlayOneShot(biteSound);
+  }
+
+  public void PlaySplashSound()
+  {
+    audioSource.PlayOneShot(splashSound);
   }
 }
