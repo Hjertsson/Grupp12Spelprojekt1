@@ -26,6 +26,7 @@ public class SceneSwitcher : MonoBehaviour
     }
     IEnumerator SwitchSceneDelay(string sceneName)
     {
+        Time.timeScale = 1;
         yield return new WaitForSeconds(1f);
         SceneManager.LoadScene(sceneName);
     }
