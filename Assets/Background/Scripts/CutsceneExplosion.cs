@@ -8,7 +8,9 @@ public class CutsceneExplosion : MonoBehaviour
 
     void Start()
     {
-        if(PlayerStatManager.ExplosionSeen)
+        PlayerFishingController player = FindAnyObjectByType<PlayerFishingController>();
+
+        if(PlayerStatManager.ExplosionSeen || player == null)
         {
             animator.Play("MushroomCloud", 0, 1f);
             return;

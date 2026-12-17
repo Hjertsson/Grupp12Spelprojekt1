@@ -75,7 +75,7 @@ public class PlayerFishingController : MonoBehaviour
                 minigameActive = false;
                 animator.SetBool("isFishing",false);
                 animator.SetBool("isReeling",false);
-                instructions_text.text = "You were to slow! The fish escaped! Press space to try again";
+                instructions_text.text = "You were to slow! The fish escaped! Click to try again";
                 return;
             }
         }
@@ -119,12 +119,9 @@ public class PlayerFishingController : MonoBehaviour
         instructions_text.text = "You found a message in a bottle!";
         yield return new WaitForSeconds(1.7f);
 
-        int index = PlayerStatManager.CurrentDay - 1;
-        index = Mathf.Clamp(index, 0, message.Length - 1);
-        messageText.text = message[index];
+        messageText.text = message[PlayerStatManager.MessagesRead];
+        PlayerStatManager.MessagesRead++;
         messagePanel.SetActive(true);
-
-
     }
 
     public void CloseMessage()
@@ -165,20 +162,25 @@ public class PlayerFishingController : MonoBehaviour
                 caught = true;
                 minigameActive = false;
                 minigameTimer = 0;
-                bool hasNotSeenMessage = PlayerStatManager.CurrentDay - 1 < message.Length;
 
-                if (!PlayerStatManager.BottleCaught && hasNotSeenMessage)
+                int dayIndex = Mathf.Clamp(PlayerStatManager.CurrentDay - 1, 0, PlayerStatManager.BottlesPerDay.Length -1);
+                int bottlesLeft = PlayerStatManager.BottlesPerDay[dayIndex] - PlayerStatManager.BottlesFoundToday;
+                bool hasMessage = PlayerStatManager.MessagesRead < message.Length;
+
+                if(bottlesLeft > 0 && hasMessage)
                 {
-                    float bottleChance = (PlayerStatManager.FishesCaught + 1f) / PlayerStatManager.QuotaGoal;
+                    int fishLeft = PlayerStatManager.QuotaGoal - PlayerStatManager.FishesCaught;
+                    float bottleChance = bottlesLeft / (float)(bottlesLeft + fishLeft - 1);
 
                     if(Random.value < bottleChance)
                     {
-                        PlayerStatManager.BottleCaught = true;
+                        PlayerStatManager.BottlesFoundToday++;
                         animator.SetTrigger("caught");
                         StartCoroutine(ShowBottle());
                         return;
                     }
                 }
+
                 instructions_text.text = "You caught a fish!";
                 animator.SetTrigger("caught");
                 StartCoroutine(changeScene());
