@@ -808,7 +808,7 @@ MonoBehaviour:
   - {fileID: 813453727766093970}
   startDay: 2
   chancePerDay: 0.15
-  damageBonus: 2
+  damageBonus: 1
 --- !u!114 &6501086848307302177
 MonoBehaviour:
   m_ObjectHideFlags: 0
