@@ -1,0 +1,524 @@
+fileFormatVersion: 2
+guid: e9c9bf33fabc5e34592db3ec797774d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7899288841980707237
+    second: SFXplayerAttacks_0
+  - first:
+      213: 1639921359375274039
+    second: SFXplayerAttacks_1
+  - first:
+      213: 4925744865208231886
+    second: SFXplayerAttacks_2
+  - first:
+      213: 8921376219236616078
+    second: SFXplayerAttacks_3
+  - first:
+      213: -6713962363997122290
+    second: SFXplayerAttacks_4
+  - first:
+      213: 6073724556335574823
+    second: SFXplayerAttacks_5
+  - first:
+      213: 4241879368778776618
+    second: SFXplayerAttacks_6
+  - first:
+      213: -2501518391510417484
+    second: SFXplayerAttacks_7
+  - first:
+      213: -6885557741164306858
+    second: SFXplayerAttacks_8
+  - first:
+      213: 793201338918870314
+    second: SFXplayerAttacks_9
+  - first:
+      213: 4453114874127197351
+    second: SFXplayerAttacks_10
+  - first:
+      213: 4396431991830109200
+    second: SFXplayerAttacks_11
+  - first:
+      213: 8080867400385779641
+    second: SFXplayerAttacks_12
+  - first:
+      213: -7338260605614705906
+    second: SFXplayerAttacks_13
+  - first:
+      213: -8123646756915781867
+    second: SFXplayerAttacks_14
+  - first:
+      213: 6289287813674687228
+    second: SFXplayerAttacks_15
+  - first:
+      213: 6462746601698175609
+    second: SFXplayerAttacks_16
+  - first:
+      213: -294654796301641978
+    second: SFXplayerAttacks_17
+  - first:
+      213: 3050004750972888369
+    second: SFXplayerAttacks_18
+  - first:
+      213: 5464970162874305766
+    second: SFXplayerAttacks_19
+  - first:
+      213: -3620033161506319118
+    second: SFXplayerAttacks_20
+  - first:
+      213: 2469418898462773646
+    second: SFXplayerAttacks_21
+  - first:
+      213: 5019896344198141629
+    second: SFXplayerAttacks_22
+  - first:
+      213: 7609720478940332798
+    second: SFXplayerAttacks_23
+  - first:
+      213: 4620378123612456284
+    second: SFXplayerAttacks_24
+  - first:
+      213: 1309851489762803631
+    second: SFXplayerAttacks_25
+  - first:
+      213: -4668517028714865586
+    second: SFXplayerAttacks_26
+  - first:
+      213: -190143879140121397
+    second: SFXplayerAttacks_27
+  - first:
+      213: 3616521454157786000
+    second: SFXplayerAttacks_28
+  - first:
+      213: -5361863417646647312
+    second: SFXplayerAttacks_29
+  - first:
+      213: -3542998810481539961
+    second: SFXplayerAttacks_30
+  - first:
+      213: -8904852439084376048
+    second: SFXplayerAttacks_31
+  - first:
+      213: 8735473043012247470
+    second: SFXplayerAttacks_32
+  - first:
+      213: -2587593377785125456
+    second: SFXplayerAttacks_33
+  - first:
+      213: 163944299716270485
+    second: SFXplayerAttacks_34
+  - first:
+      213: -2249030694104600075
+    second: SFXplayerAttacks_35
+  - first:
+      213: 4052461806372240717
+    second: SFXplayerAttacks_36
+  - first:
+      213: -2835945168442671597
+    second: SFXplayerAttacks_37
+  - first:
+      213: -8029995286841957759
+    second: SFXplayerAttacks_38
+  - first:
+      213: -9119691260797917121
+    second: SFXplayerAttacks_39
+  - first:
+      213: 7265171253966161015
+    second: SFXplayerAttacks_40
+  - first:
+      213: -5574405490471742422
+    second: SFXplayerAttacks_41
+  - first:
+      213: 8487281894743766469
+    second: SFXplayerAttacks_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SFXplayerAttacks_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1877c7959ef9d60800000000000000
+      internalID: 7899288841980707237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_1
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 2000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7309325a9cb22c610800000000000000
+      internalID: 1639921359375274039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_2
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 2000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7e0f07bd2cb5440800000000000000
+      internalID: 4925744865208231886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_3
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 2000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87473767681fcb70800000000000000
+      internalID: 8921376219236616078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e011c925dc633d2a0800000000000000
+      internalID: -6713962363997122290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fe2f3dd443a4450800000000000000
+      internalID: 6073724556335574823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_6
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a200e1cbfce2eda30800000000000000
+      internalID: 4241879368778776618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_7
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1000
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf3aeac642d84dd0800000000000000
+      internalID: -2501518391510417484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ed57537b59170a0800000000000000
+      internalID: -6885557741164306858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_9
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d9f994a64020b00800000000000000
+      internalID: 793201338918870314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_10
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a42c586264accd30800000000000000
+      internalID: 4453114874127197351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SFXplayerAttacks_11
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 0
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c52307a93430d30800000000000000
+      internalID: 4396431991830109200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d688e59e468b6ae4b833c907842293ea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1000.0,"y":1000.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SFXplayerAttacks_0: 7899288841980707237
+      SFXplayerAttacks_1: 1639921359375274039
+      SFXplayerAttacks_10: 4453114874127197351
+      SFXplayerAttacks_11: 4396431991830109200
+      SFXplayerAttacks_2: 4925744865208231886
+      SFXplayerAttacks_3: 8921376219236616078
+      SFXplayerAttacks_4: -6713962363997122290
+      SFXplayerAttacks_5: 6073724556335574823
+      SFXplayerAttacks_6: 4241879368778776618
+      SFXplayerAttacks_7: -2501518391510417484
+      SFXplayerAttacks_8: -6885557741164306858
+      SFXplayerAttacks_9: 793201338918870314
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
